@@ -1,0 +1,9 @@
+{
+  "model": "sentence-transformers/LaBSE",
+  "chunks": 240,
+  "dim": 768,
+  "built": "2026-11-01",
+  "truncated_chunks": 0,
+  "longest_chunk_tokens": 285,
+  "max_len": 512
+}

@@ -1,0 +1,9 @@
+{
+  "model": "tfidf char 3-5 grams",
+  "chunks": 240,
+  "dim": 14790,
+  "built": "2026-11-01",
+  "truncated_chunks": null,
+  "longest_chunk_tokens": null,
+  "max_len": null
+}

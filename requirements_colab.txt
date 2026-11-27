@@ -1,0 +1,6 @@
+transformers
+accelerate
+bitsandbytes
+huggingface_hub
+sentence-transformers
+faiss-cpu

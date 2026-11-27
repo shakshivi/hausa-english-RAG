@@ -1,0 +1,617 @@
+﻿item,question_id,query_language,type,question,expected_key_facts,passages,answer,auto_abstained,auto_english_share,faithfulness (0-2),language_quality (1-5),key_facts_covered,critical_error (Y/N),notes
+B001,q08,ha,answerable,Zan iya ba jariri sabuwar haihuwa ruwa?,do not give newborns water | breast milk is about 90% water | other water may be unsafe and can cause diarrhoea,"[1] Is it bad to give newborn water?
+It’s wrong to give newborn water. Newborn gets water from breast milk (breast milk is 90% water); water from other sources are considered not safe and pure, and could cause diarrhoea.
+[2] Ana ganin alamar farko ta rashin-ruwa-a-jiki, ko kuma idan jariri yayi gudawa ko kuma yanata amai, to aita bashi nono iya yadda zai iya sha. A tashi jariri yasha duk bayan sa'a 2. Za'a iya kuma bashi
+ruwan-gishiri-da-suga (rehydration drink) - ana kan aikinsa
+, ɗan haɗin ruwa ne da ɗan gishiri kaɗan dakuma suga. A bada ruwan-gishiri-da-suga bayan yasha nono. Yanada wahala ace uwa tana ci tana koshi amma
+bata samar da isashshen nono
+.
+Idan jariri marar isashshen ruwa bai sami cigaba ba bayan 'yan sa'o'i, to a nemi taimakon likita domin samar da ruwa a jikin jaririn.
+[3] Bai kyautuwa a bama jariri ruwa?
+Ba’aso a bama jariri ruwa, Jariri yana samun ruwa daga (nono) mama, (nono yana da kashi 90% ruwa) ruwa da wani abu ba nono ba ana kallonsa bai da kyau ga jariri, zai iya sashi gudawa.","Ba ya kyautuwa baidawa sabuwar haihuwa ruwa [1, 3]. Jariri yana samun ruwa daga nonon bayyaye (wanda kashi 90% din sa ruwa) [1, 3]. Ruwa daga wasu hanyoyin ba a gani da yake da aminci ko tsarki, kuma yana iya haddasa jaririn gudawa [1, 3].",False,0.0,,,,,
+B002,q08,ha,answerable,Zan iya ba jariri sabuwar haihuwa ruwa?,do not give newborns water | breast milk is about 90% water | other water may be unsafe and can cause diarrhoea,"[1] Is it bad to give newborn water?
+It’s wrong to give newborn water. Newborn gets water from breast milk (breast milk is 90% water); water from other sources are considered not safe and pure, and could cause diarrhoea.
+[2] Ana ganin alamar farko ta rashin-ruwa-a-jiki, ko kuma idan jariri yayi gudawa ko kuma yanata amai, to aita bashi nono iya yadda zai iya sha. A tashi jariri yasha duk bayan sa'a 2. Za'a iya kuma bashi
+ruwan-gishiri-da-suga (rehydration drink) - ana kan aikinsa
+, ɗan haɗin ruwa ne da ɗan gishiri kaɗan dakuma suga. A bada ruwan-gishiri-da-suga bayan yasha nono. Yanada wahala ace uwa tana ci tana koshi amma
+bata samar da isashshen nono
+.
+Idan jariri marar isashshen ruwa bai sami cigaba ba bayan 'yan sa'o'i, to a nemi taimakon likita domin samar da ruwa a jikin jaririn.
+[3] Bai kyautuwa a bama jariri ruwa?
+Ba’aso a bama jariri ruwa, Jariri yana samun ruwa daga (nono) mama, (nono yana da kashi 90% ruwa) ruwa da wani abu ba nono ba ana kallonsa bai da kyau ga jariri, zai iya sashi gudawa.","Ba ya kyau a ba jariri sabuwar haihuwa ruwa [3]. Jariri yana samun ruwa daga dama [3]. Ruwa daga tushe daban ya kamata a yi kokarin kada a ba shi saboda yana iya haifar da rashin gudawa [1, 3].",False,0.0,,,,,
+B003,q23,en,answerable,When do most newborn deaths happen?,about 75% of newborn deaths happen in the first week of life | about 1 million newborns die within the first 24 hours,"[1] Most neonatal deaths (75%) occur during the first week of life, and about 1 million newborns die within the first 24 hours. Among neonates, the leading causes of death include premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies, which collectively account for almost 4 in every 10 deaths in children under 5 years of age. It is worth noting that although the rates for the leading causes of neonatal deaths have declined globally since 2000, they accounted for the same proportion of under-5 deaths – 4 in 10 – in 2000 and 2022. Access to and availability of quality health care continues to be a matter of life or death for mothers and newborns globally.
+[2] The first month of life is the most vulnerable period for child survival, with 2.3 million newborns dying in 2022.
+Neonatal deaths have decreased by 44% since 2000. Yet in 2022, nearly half (47%) of all deaths in children under 5 years of age occurred in the newborn period (the first 28 days of life), which is among the most vulnerable periods of life and requires intensified quality intrapartum and newborn care.
+In 2022, sub-Saharan Africa accounted for 57% (2.8 (2.5–3.3) million) of total under-5 deaths but only 30% of global live births. Sub-Saharan Africa had the highest neonatal mortality rate in the world at 27 deaths per 1000 live births, followed by central and southern Asia, with a neonatal mortality rate of 21 deaths per 1000 live births.
+[3] Children continue to face different chances of survival based on where they are born, with sub-Saharan Africa and southern and central Asia bearing the heaviest burden for newborn deaths. Sub-Saharan Africa had the highest neonatal mortality rate in 2022 at 27 deaths per 1000 live births, followed by central and southern Asia with 21 deaths per 1000 live births. In sub-Saharan Africa the risk of death in the first month of life is 11 times higher than that in the lowest-mortality region, Australia and New Zealand. At country level, NMRs in 2022 ranged from 0.7 death per 1000 live births to 39.4 deaths per 1000 live births, and the risk of dying before the 28th day of life for a child born in the highest-mortality country was about 60 times greater than in the lowest-mortality country.","Most neonatal deaths (75%) occur during the first week of life [1]. The first month of life is the most vulnerable period for child survival, with nearly half (47%) of all deaths in children under 5 years of age occurring in the newborn period, which is the first 28 days of life [2].",False,0.298,,,,,
+B004,q34,mixed,answerable,"Baby na yana da fast breathing da fever, shin ya kamata in kai shi clinic?",fast breathing and fever are danger signs in a newborn | take the baby to the nearest health facility; do not panic,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] What should I do when I see such signs?
+Don’t panic, get help and take your baby to the nearest healthcare facility/Primary Health Centre
+[3] What are the danger signs I should look out for in newborn?
+The following are danger signs to look for in the newborn:
+Not feeding since birth or stopped feeding;
+Convulsion;
+Respiratory rate of 60 or more (fast breathing);
+Severe chest in-drawing (difficulty in breathing);
+Temperature of ≥ 37.5 degree centigrade (fever);
+Temperature ≤ 35.5 degree centigrade (hypothermia);
+Only moves when stimulated or not even when stimulated (weakness or lethargy);
+Yellow soles (sign of jaundice);
+Umbilicus redness or draining pus, skin boils, or eyes draining pus (sign of local infection)","Eh, dole ne ka kai shi clinic [1]. Dangerous signs da ya kamata ka kalle a cikin bayi na haihuwa sun haɗa da: ƙaramin motsawa ko rashin motsawa yayin da aka ƙarfafa shi [3], da kuma ƙaramin motsawa ko rashin motsawa yayin da aka ƙarfafa shi [3]. Idan ƙaramin motsawa ya yi sauri sama da 60 ko ƙasa da 60, wannan yana iya zama rashin isasshen huhu [3]. Haka kuma, zafi sama da 37.5 digiri santigreyed (fever) yana ɗaya daga cikin alamun da ya kamata a kalle [3].",False,0.0,,,,,
+B005,q05,ha,answerable,Wadanne alamomi ne ke nuna cewa mace mai ciki tana cikin hatsari?,"vaginal bleeding | convulsions or fits | severe headache with blurred vision | fever with weakness | severe abdominal pain | fast or difficult breathing | swelling of fingers, face and legs | go to a hospital or health centre immediately","[1] Yaya zan gane ina da ciki
+Alamomi da yanayin samun ciki ya banbanta daga mace – zuwa mace, daya daga cikin alamomina samun ciki shine ;rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wassu alamomi zasu baiyana.
+Alamomin sun hada da gajiya, yawan fitsari, tashin zuciya, girman nono, da kuma yawna kwadayi mafita, shine ayi gwajin ciki.
+[2] Numfashi da sauri da sauri:
+sama da sau 60 a minti daya a lokacin bacci ko hutu.
+kirji ya luɓa ciki
+ƙirji ya luɓa ciki hanci yana kusir-kusir
+Ƙoƙarin shaƙar iska:
+ƙirji ya luɓa ciki, gurnani, hanci yana kusir-kusir domin ƙoƙarin (shaƙar iska), a lokacin bacci ko hutu.
+Zazzaɓi,
+zafin jiki ya wuce 37.5 0 C ko kuma yayi ƙasa da 35.5 0 C
+Matsanantan ƙuraje
+da ƙuraje masu ruwa. (ƙananan ƙuraje ba matsala ba ne)
+Ƙin cin abinci.
+Farkawa da ƙyar
+, ko kuma yayi kamar baya jin ki.
+Shiɗewa:
+fita daga hayyaci dakuma shure-shure.
+[3] Wassu irin alamomi ne na tsoritarwa lokacin goyon ciki?
+Idan daya daga cikin wandannan suka baiyana to a dauki mai cikin zuwa asibiti mafi kusa dan tseratar da rayuwan ta, alamomin sun hada da:-
+Zuban jinni daga mara.
+Cizon harshe da yawan mika.
+Ciwon kai da rashin gani.
+Zazzabi da ciwon jiki.
+Ciwon ciki
+.Rashinko yawan numfashi.
+Yawan ciwo.
+Kumburin kafa, yatsu, da kuma fuska.","Alamomin da ke nuna cewa mace mai ciki tana cikin hatsari sun haɗa da:
+
+*   Zuban jinni daga mara [3].
+*   Cizon harshe da yawan mika [3].
+*   Ciwon kai da rashin gani [3].
+*   Zazzabi da ciwon jiki [3].
+*   Ciwon ciki [3].
+*   Rashinko yawan numfashi [3].
+*   Yawan ciwo [3].
+*   Kumburin kafa, yatsu, da kuma fuska [3].",False,0.0,,,,,
+B006,q34,mixed,answerable,"Baby na yana da fast breathing da fever, shin ya kamata in kai shi clinic?",fast breathing and fever are danger signs in a newborn | take the baby to the nearest health facility; do not panic,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] What should I do when I see such signs?
+Don’t panic, get help and take your baby to the nearest healthcare facility/Primary Health Centre
+[3] What are the danger signs I should look out for in newborn?
+The following are danger signs to look for in the newborn:
+Not feeding since birth or stopped feeding;
+Convulsion;
+Respiratory rate of 60 or more (fast breathing);
+Severe chest in-drawing (difficulty in breathing);
+Temperature of ≥ 37.5 degree centigrade (fever);
+Temperature ≤ 35.5 degree centigrade (hypothermia);
+Only moves when stimulated or not even when stimulated (weakness or lethargy);
+Yellow soles (sign of jaundice);
+Umbilicus redness or draining pus, skin boils, or eyes draining pus (sign of local infection)","Idan ka ga alamodin numfashi (fast breathing) da zazzuɓa (fever) a kan yaronka, kada ka yi fargaba, ka nemi taimako kuma ka kai yaronka zuwa asibiti mafi kusa ko cibin asibiti [2]. Alamomin haɗin da suka shafi numfashi da zazzuɓa sun haɗa da numfashi wanda ya kai 60 ko fiye da haka [3] da zazzuɓar da ke sama da digdigin 37.5 centigrade [3].",False,0.0,,,,,
+B007,q42,ha,unanswerable,Nawa ne kudin haihuwa a asibiti a Abuja?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Addinina ya hanani haihuwa a asibiti to yaya zanyi?
+Ma’aikatan lafiya sun samu horaswa akan renon ciki da kula da jarirai, suna fahinta yanayi akan ciki da kike daukan shi kuma suna bada taimako wajen haihuwa da kuma dakile duk wata matsa da yake da alaka da goyon ciki da kuma haihuwa.
+[3] Wassu muhamman bayane zan tanana lokacin zuwa awun farko?
+Zuwanki na farko zai baki daman a saki jerin masu zuwa awu zaki ba ma ingozuman ki bayanai muhimmai daga nan zata saki jerin wanda za’ana kulawa dasu tsawonlokacin goyon ciki awannan asibitin ko shaka tafin.
+In daga baya kika yanke shawaran haihuwa a wani asibiti daban da wanda kike awu, sai ki tattauna da ma’aikatan lafiya.",NOT_COVERED,True,0.5,,,,,
+B008,q35,mixed,answerable,Yaushe zan koma clinic bayan delivery?,within 24 hours of a home birth and in the first week after birth | the baby is checked and early danger signs treated,"[1] Why should I attend post natal clinic?
+Attending postnatal clinic is very important within 24 h (for home delivery) and for the first week after birth. Doctors examine the general health and wellbeing of the child. Early danger signs of the baby’s health are spotted early on and treated.
+[2] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[3] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.","Za ka koma clinic bayan haihuwa cikin awa 24 bayan haihuwa idan haihuwa ta faru a gida, kuma don sati daya bayan haihuwa [1, 3].",False,0.0,,,,,
+B009,q28,en,answerable,Which contraceptive method also protects against HIV and other infections?,"condoms are the only method that prevents both pregnancy and sexually transmitted infections, including HIV","[1] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.
+[2] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[3] Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”. It requires intensified support for contraceptive services, including through the implementation of effective government policies and programmes.
+WHO is working to promote access and use of contraception by producing evidence-based guidelines on safety and service delivery and on ensuring human rights in contraceptive programmes. WHO assists countries to adapt and implement these tools. Additionally, WHO participates in developing new contraceptive technologies. We lead and carry out research to improve how people access and receive contraceptive information and services","Condoms are the only method that also protects against sexually transmitted infections, including HIV [1]. Condoms can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV [2].",False,0.25,,,,,
+B010,q25,en,answerable,Why should I deliver in a health facility rather than with a traditional birth attendant?,"health professionals can do an ultrasound and check blood sugar and blood pressure | they check the baby's size, heartbeat and growth | they can find problems and give emergency care","[1] I used a traditional birth attendant (TBA) for my deliveries, why should I use the health facilities?
+Health care professionals can take care of you in many different ways than traditional birth attendants can. Health professionals take care of many pregnant women and have information for you about healthy pregnancy, so that you can take care of yourself and the baby. For example, they can get you an ultrasound, check your blood sugar and blood pressure, check the baby’s size, heart beat and growth and much more.
+They can also help you find out if something is wrong and get you the right care you need at that time including emergency complications
+[2] My religion forbids me to deliver in the hospital, what should I do?
+Health providers are trained and experts in maternal and child care, they understand best your situation and expected outcome of your pregnancy and can offer help to deliver your baby and manage any complications related to pregnancy and deliveries.
+[3] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.","Health care professionals can take care of you in many different ways than traditional birth attendants can. They provide a range of services, including ultrasounds, monitoring your and the baby's health, and managing complications. They can also help you find out if something is wrong and get you the right care you need at that time, including emergency complications. [1] [3]",False,0.305,,,,,
+B011,q32,mixed,answerable,"Mene ne exclusive breastfeeding, kuma har na tsawon wane lokaci ya kamata a yi?","only breast milk, no other liquids or solids, not even water | for the first 6 months | then add complementary foods and keep breastfeeding","[1] What is exclusive breastfeeding?
+Exclusive breastfeeding means that a mother feeds her newborn with only breast milk. No other liquids or solid are given, not even water. But, oral rehydration solution, drops/syrups of vitamins, minerals or medicines can be given to the newborn.
+[2] Infants born to mothers receiving lifelong antiretroviral therapy (ART) can safely initiate breastfeeding in the first hour after birth, breastfeed exclusively for six months and continue breastfeeding until at least 12 months of age with very little risk of acquiring HIV (8). Mothers living with HIV should breastfeed for at least 12 months and may continue breastfeeding for up to 24 months or longer (similar to the general population) while being fully supported for ART adherence. In settings where national health authorities recommend breastfeeding for HIV-infected mothers, visit the e-library of evidence for nutrition actions (eLENA) for guidelines and interventions to optimize adherence.
+[3] What are the benefits of exclusive breastfeeding?
+Breastfeeding has many health benefits for both the mother and the baby. Breast milk contains all the nutrients a baby needs in the first six months of life.","Exclusive breastfeeding yana nufin cewa mace ta ciyar da jaririnta da madarar nononta kawai. Babu wasu ruwa ko abinci da ake ba da jaririn, ko da ruwa. Amma, ana iya ba da ruwa mai dadi, ruwan 'ya'yan itace, da kuma maganin bitamin, ma'adanai ko magunguna ga jaririn. Wannan ya kamata ya kasance har zuwa watanni shida, bayan haka, ya kamata a ci gaba da shayarwa har zuwa wata 12 ko fiye.",False,0.0,,,,,
+B012,q13,ha,answerable,Jaririna yana numfashi da sauri kuma jikinsa yana da zafi sosai. Me ya kamata in yi?,"breathing faster than 60 breaths a minute at rest or asleep is a danger sign | temperature above 37.5 or below 35.5 degrees C is a danger sign | other signs: refusing to feed, hard to wake, convulsions | take the baby to a health facility; do not panic","[1] Kwantar da jaririn akan wure mai tauri,
+teburi ko daƃe, ki saka zani a ƙarƙashinsa, kuma ki ɗan rufe shi da shi domin ya sami ɗumi.
+Ki ɗan ɗaga haƃar jaririn kaɗan,
+ta riƙa kallon sama, kuma zai taimaka idan aka saka dan nannaɗaɗɗen zani a ƙarƙashin kafadarsa (jaririn). Wannan zai sa maƙogwaronsa ya buɗe domin numfashin (shigar iskar da za'a busa).
+Jaririn ya kalli sama kamar haka.
+Kar ayi haka.
+Buɗe bakin ki sosai.
+Lulluƃe hanci dakuma bakin jaririn da leƃukanki.
+Ki lulluɓe inda aka zagaye da bakinki.
+Zaki iya amfani da jakar leda ko abin rufe baki, maimakon bakinki
+Busa iska cikin jaririn a hankali.
+Ki riƙa busawar kaɗan-kaɗan da sauri-da-sauri duk bayan daƙiƙa 1 ko 2. Ki yi a hankali karki busa da ƙarfi domin gujewa rauni ga 'yan huhunan jaririn.
+Bayan duk busa, sai ki ɗan tsaya domin jaririn ya fitar da numfashi.
+[2] Idan ki ka ga kamar iska bata shiga ko kuma ta daina shiga. Sai ki sake ɗaga haɓar jaririn sama ki tabbatar tana miƙe kuma maƙogwaron a buɗe yake. Sannan ki sake gwadawa (kamar da).
+Idan jaririn ya fara kuka, ko kuma yana numfashi a ƙalla sau 30 a minti ɗaya, shi-da-kansa, to yanzu komai yayi dai-dai. Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi. Zai kuma wartsake. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? Shin yana numfashi a sauƙaƙe? Idan launin jikinsa ko bakinsa ya canza ko yana numfashi da ƙyar. To ki nemi taimako (da gaggawa).
+Idan bayan minti 20 da yin busar numfashin ceton, jaririn bai fara numfashi da kansa ba, to wataƙila ya mutu. To a irin wannan lokacin na firgici sai ki kasance tare da wannan iyali, domin suna da buƙatarki.
+[3] To kada ki dake shi (maimakon haka, bi waɗannan matakan kamar haka:
+Cire majinar da take cikin bakin jaririn
+, ta hanyar share ta a hankali da yatsan ki wanda kika nannaɗe shi da ɗan ƙyalle mai tsafta. Ko kuma kiyi amfani da sirinjin (allura), ko kuma abin zuƙowa domin cire majina daga bakin (jaririn), sannan kuma hancin sa.
+Riƙa shafa bayan jaririn a hankali
+: Yi amfani da tawul mai tsafta domin ɗumama dakuma busarda shi (jaririn), a lokaci guda kuma ki riƙa shafa ƙarƙashin ƙafarsa. Wannan zai taimaka wajan saka shi (jaririn) yaja ƙaƙƙarfan numfashi.
+To idan jaririn har yanzu bayyi numfashi ba, ko kuma ya daina numfashi, to anan dole ayi masa Busar Numfashin Ceto.",NOT_COVERED,True,0.5,,,,,
+B013,q32,mixed,answerable,"Mene ne exclusive breastfeeding, kuma har na tsawon wane lokaci ya kamata a yi?","only breast milk, no other liquids or solids, not even water | for the first 6 months | then add complementary foods and keep breastfeeding","[1] What is exclusive breastfeeding?
+Exclusive breastfeeding means that a mother feeds her newborn with only breast milk. No other liquids or solid are given, not even water. But, oral rehydration solution, drops/syrups of vitamins, minerals or medicines can be given to the newborn.
+[2] Infants born to mothers receiving lifelong antiretroviral therapy (ART) can safely initiate breastfeeding in the first hour after birth, breastfeed exclusively for six months and continue breastfeeding until at least 12 months of age with very little risk of acquiring HIV (8). Mothers living with HIV should breastfeed for at least 12 months and may continue breastfeeding for up to 24 months or longer (similar to the general population) while being fully supported for ART adherence. In settings where national health authorities recommend breastfeeding for HIV-infected mothers, visit the e-library of evidence for nutrition actions (eLENA) for guidelines and interventions to optimize adherence.
+[3] What are the benefits of exclusive breastfeeding?
+Breastfeeding has many health benefits for both the mother and the baby. Breast milk contains all the nutrients a baby needs in the first six months of life.","Exclusive breastfeeding yana nufin uwa tana cin ƙwayar ruwan ƙusu kawai ga yaro sabon ilaka, kuma babu wani ruwa ko abu kuma a ba shi [1]. Yaro da ya haifa daga uwa mai karɓar ART na iya fara cin ƙwayar ruwan ƙusu a cikin awanni guda na farko bayan haihuwa, kuma ya ci ƙwayar ruwan ƙusu kawai na tsawon watanni shida tare da ƙarancin haɗarin samun HIV [2]. Uwa da ke da HIV ya kamata ta ci ƙwayar ruwan ƙusu naƙaniyar watanni 12 kuma za ta iya ci ƙwayar ruwan ƙusu har zuwa watanni 24 ko fiye da haka [2].",False,0.0,,,,,
+B014,q35,mixed,answerable,Yaushe zan koma clinic bayan delivery?,within 24 hours of a home birth and in the first week after birth | the baby is checked and early danger signs treated,"[1] Why should I attend post natal clinic?
+Attending postnatal clinic is very important within 24 h (for home delivery) and for the first week after birth. Doctors examine the general health and wellbeing of the child. Early danger signs of the baby’s health are spotted early on and treated.
+[2] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[3] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.","Yana da muhimmanci ka ziyi asibiti a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida, da kuma cikin sati ɗaya bayan haihuwa [1, 3]. Likita zai duba lafiyar yaro don gano da magance halamun cututtuka da wuri [1, 3].",False,0.0,,,,,
+B015,q41,en,unanswerable,What can I do if I had unprotected sex and want to avoid pregnancy?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[2] Infertility, defined as the inability to conceive after 12 months of regular unprotected sex, affects around 1 in 6 adults during their lifetime. It can stem from many causes, including infections, medical conditions, or environmental and lifestyle factors. Both men and women can experience infertility, yet women often bear the larger burden of social blame. In some settings, this can lead to stigma or emotional distress. Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods do not cause infertility.
+[3] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.","Barrier methods like condoms can prevent pregnancy if used correctly [3]. Condoms are the only method that can prevent pregnancy and the transmission of sexually transmitted infections, including HIV [1, 3].",False,0.321,,,,,
+B016,q08,ha,answerable,Zan iya ba jariri sabuwar haihuwa ruwa?,do not give newborns water | breast milk is about 90% water | other water may be unsafe and can cause diarrhoea,"[1] Is it bad to give newborn water?
+It’s wrong to give newborn water. Newborn gets water from breast milk (breast milk is 90% water); water from other sources are considered not safe and pure, and could cause diarrhoea.
+[2] Ana ganin alamar farko ta rashin-ruwa-a-jiki, ko kuma idan jariri yayi gudawa ko kuma yanata amai, to aita bashi nono iya yadda zai iya sha. A tashi jariri yasha duk bayan sa'a 2. Za'a iya kuma bashi
+ruwan-gishiri-da-suga (rehydration drink) - ana kan aikinsa
+, ɗan haɗin ruwa ne da ɗan gishiri kaɗan dakuma suga. A bada ruwan-gishiri-da-suga bayan yasha nono. Yanada wahala ace uwa tana ci tana koshi amma
+bata samar da isashshen nono
+.
+Idan jariri marar isashshen ruwa bai sami cigaba ba bayan 'yan sa'o'i, to a nemi taimakon likita domin samar da ruwa a jikin jaririn.
+[3] Bai kyautuwa a bama jariri ruwa?
+Ba’aso a bama jariri ruwa, Jariri yana samun ruwa daga (nono) mama, (nono yana da kashi 90% ruwa) ruwa da wani abu ba nono ba ana kallonsa bai da kyau ga jariri, zai iya sashi gudawa.","A'a, ba kyauta bane a baiwa jariri ruwa. Jariri yana samun ruwa daga nonon uwa, wanda ke da kashi 90% ruwa. Ruwa daga wani abu ba nono ba ana kallonsa bai da kyau ga jariri kuma zai iya sa shi gudawa. [3]",False,0.0,,,,,
+B017,q07,ha,answerable,Me ya sa ake so a kai uwa da jariri asibiti bayan haihuwa a gida?,a postnatal visit is important within 24 hours of a home birth and in the first week | the baby is examined | early danger signs are spotted and treated,"[1] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.
+[2] Idan ya zama dole a aika da uwa zuwa ga asibiti ko kuma domin wani dalili bazata iya riƙe jaririn ta ba, to sai uba ko wani daga cikin 'yan uwa ya riƙe shi fata-da-fata.
+[3] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.","Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa [1]. Likita yana duba lafiya da rayuwar yaro, kuma ana gane da magance halamun cututtuka akan lafiyan jariri a lokaci [1].",False,0.0,,,,,
+B018,q25,en,answerable,Why should I deliver in a health facility rather than with a traditional birth attendant?,"health professionals can do an ultrasound and check blood sugar and blood pressure | they check the baby's size, heartbeat and growth | they can find problems and give emergency care","[1] I used a traditional birth attendant (TBA) for my deliveries, why should I use the health facilities?
+Health care professionals can take care of you in many different ways than traditional birth attendants can. Health professionals take care of many pregnant women and have information for you about healthy pregnancy, so that you can take care of yourself and the baby. For example, they can get you an ultrasound, check your blood sugar and blood pressure, check the baby’s size, heart beat and growth and much more.
+They can also help you find out if something is wrong and get you the right care you need at that time including emergency complications
+[2] My religion forbids me to deliver in the hospital, what should I do?
+Health providers are trained and experts in maternal and child care, they understand best your situation and expected outcome of your pregnancy and can offer help to deliver your baby and manage any complications related to pregnancy and deliveries.
+[3] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.","Health care professionals can provide care in many different ways than traditional birth attendants [1]. They have information regarding healthy pregnancy to help you care for yourself and the baby [1]. They can perform specific procedures, such as providing an ultrasound, checking blood sugar and blood pressure, and monitoring the baby’s size, heart beat, and growth [1]. Additionally, they can identify if something is wrong and provide the necessary care for emergency complications [1].",False,0.254,,,,,
+B019,q10,ha,answerable,Me ya sa nonon farko yake da muhimmanci ga jariri?,"colostrum is the first milk, thick and yellowish | it contains antibodies that protect the baby from infection | it helps the baby pass the first stools and clear excess bilirubin, helping prevent jaundice | do not discard it; it is the baby's first food","[1] Nonon farko wanda ake kira da colostrum yana zuwa ɗan kaɗan, amma ya wadace jariri sabuwar haihuwa. (Cikin jariri yakan iya riƙe 'yan cikin cokula ne na madara). Colostrum yana da danƙo kuma launinsa rawaya-rawaya ne, amma duk da kamarsa da ban take, shi ne mafi can-cantar abinci ga jariri sabuwar haihuwa. Yana ɗauke da antibodies (garkuwar jiki) - wato wani abu da jikin mahaifiya ke samarwa wanda yake kare jaririn daga kamuwa da cuta. Kada a zubar da nonon farko. Yafi kowanne irin magani kima a wurin jariri. Shayar da nono a kwana biyu na farkon (haihuwa) shima yana da muhimmanci, shi yake samarda nono na asali wanda mahaifiya take fara samarwa acikin kwana 3 na bayan haihuwa. Iya yawan shan maman da jariri keyi iya yawan nonon da mahaifiyarsa zata samar.
+[2] Minene muhimmancin nono ( mama) na farko?
+Yana da tarin sinadarai masu bada kariya ma jiki wanda suke taimako wajen Kare lafiyan jariri. Kuma yan taimakawa jarirai wajen Karin lafiya. Kuma yana taimakawa wajen kare shawara ga jariri.
+[3] Me ake nufi da ruwan nono na farko da zarar an haihu?
+Shine ruwa nono na farko da zai fara fitowa daga mama (nono) mace bayan haihuwa. Nono ne na musamman launin yalo ko kalar lemo mai kauri da danko. Yana da karancin mai amma yana da sinadarin Karin karfi dana gina jiki.",Nono na farko yana da muhimmanci ga jariri saboda yana dauke da antibodies (garkuwar jiki) wanda jikin mahaifiya ke samarwa don kare jaririn daga kamuwa da cuta [1]. Yana da tarin sinadarai masu bada kariya ga jiki wanda ke taimakawa wajen kare lafiyar jariri [2].,False,0.0,,,,,
+B020,q44,mixed,unanswerable,Shin jariri yana bukatar vitamin A supplement?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Shin jaririn yayi kama da sauran jarirai?
+Shin ɓangaroron jikinsa na dama dana hagu girmansu da siffarsu da wurinsu ɗaya?
+Shin fatarsa a haɗe take?A duba, musamman ma ƙasan baya. Wani lokacin akan sami 'yar ƙaramar ƙofa anan wadda take bukatar tiyata ba tare da bata lokaci ba.
+Shin yayi fitsari? Wani lokacin jariri baya yin fitsari ranar farko. Amma yakamata yayi fitsari sau dayawa a rana ta biyu, sannan duk bayan 'yan sa'o'i bayan nan. Idan baya isashshen fitsari, ko kuma fitsarin yana da launi mai duhu da ware mai ƙarfi, to yana buƙatar ƙarin shan nono sosai. Ko kuma wataƙila yana da matsalar ƙoda.
+[3] Around the age of 6 months, an infant’s need for energy and nutrients starts to exceed what is provided by breast milk, and additional (complementary) foods are necessary to meet those needs. If complementary foods are not introduced around the age of 6 months, or if they are given before this age, growth may falter. Guiding principles for appropriate complementary feeding are:
+continue frequent breastfeeding up to 2 years of age or beyond;
+practise responsive feeding : recognizing and responding to signs of hunger and fullness;
+practise good hygiene and proper food handling;
+start at 6 months with small amounts of food and increase gradually as the child gets older;
+gradually increase food consistency and variety;",NOT_COVERED,True,0.5,,,,,
+B021,q28,en,answerable,Which contraceptive method also protects against HIV and other infections?,"condoms are the only method that prevents both pregnancy and sexually transmitted infections, including HIV","[1] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.
+[2] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[3] Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”. It requires intensified support for contraceptive services, including through the implementation of effective government policies and programmes.
+WHO is working to promote access and use of contraception by producing evidence-based guidelines on safety and service delivery and on ensuring human rights in contraceptive programmes. WHO assists countries to adapt and implement these tools. Additionally, WHO participates in developing new contraceptive technologies. We lead and carry out research to improve how people access and receive contraceptive information and services",The contraceptive method that also protects against HIV and other infections is condoms. [3],False,0.308,,,,,
+B022,q03,ha,answerable,Zan iya ci gaba da shan giya yayin da nake da juna biyu?,alcohol can harm the developing baby and affect its growth | it can cause fetal alcohol syndrome | avoid alcohol in pregnancy,"[1] I na shan giya kuma ina da ciki in bari?
+Shangiya lokacin goyon ciki zai iya illatar da yaron da yake cikin ciki. Giya zai iya shiga cikin yaron daga mahaifiya ta cikin jini kuma hakan zai iya lalata kwayoyin halittan yaron yayin da yaron ya fara girma a cikin ciki. Kuma yana bata kwakwalwan yaron. Dan haka aguji giya matsawar iyawa lokacin goyon ciki.
+[2] Yana da amfani na sadu (jima’i) da mijin na lokacin goyon ciki?
+Yana da muhimmanci amma ki nemi shawaran likita.
+[3] In na yanke shawara karna shayar da jaririna da mama (nono) wace hanya zanbi?
+Sai dai in uwa tana da wani rashin lafiya na musamman shayar da jariri shine mafi kyau. Amma idan da wani dalili irin abincin jariri ya kyautu ayi amfani dashi ta yanda ya dace.","Shan giya lokacin goyon ciki yana iya illatar da yaron da yake cikin ciki [1]. Giyan zai iya shiga cikin yaron daga mahaifiya ta cikin jini, wanda hakan zai iya lalata kwayoyin halittan yaron yayin da yake girma kuma yana bata kwakwalwan yaron [1]. Saboda haka, yana da kyau a kauce shan giya a lokacin goyon ciki [1].",False,0.0,,,,,
+B023,q10,ha,answerable,Me ya sa nonon farko yake da muhimmanci ga jariri?,"colostrum is the first milk, thick and yellowish | it contains antibodies that protect the baby from infection | it helps the baby pass the first stools and clear excess bilirubin, helping prevent jaundice | do not discard it; it is the baby's first food","[1] Nonon farko wanda ake kira da colostrum yana zuwa ɗan kaɗan, amma ya wadace jariri sabuwar haihuwa. (Cikin jariri yakan iya riƙe 'yan cikin cokula ne na madara). Colostrum yana da danƙo kuma launinsa rawaya-rawaya ne, amma duk da kamarsa da ban take, shi ne mafi can-cantar abinci ga jariri sabuwar haihuwa. Yana ɗauke da antibodies (garkuwar jiki) - wato wani abu da jikin mahaifiya ke samarwa wanda yake kare jaririn daga kamuwa da cuta. Kada a zubar da nonon farko. Yafi kowanne irin magani kima a wurin jariri. Shayar da nono a kwana biyu na farkon (haihuwa) shima yana da muhimmanci, shi yake samarda nono na asali wanda mahaifiya take fara samarwa acikin kwana 3 na bayan haihuwa. Iya yawan shan maman da jariri keyi iya yawan nonon da mahaifiyarsa zata samar.
+[2] Minene muhimmancin nono ( mama) na farko?
+Yana da tarin sinadarai masu bada kariya ma jiki wanda suke taimako wajen Kare lafiyan jariri. Kuma yan taimakawa jarirai wajen Karin lafiya. Kuma yana taimakawa wajen kare shawara ga jariri.
+[3] Me ake nufi da ruwan nono na farko da zarar an haihu?
+Shine ruwa nono na farko da zai fara fitowa daga mama (nono) mace bayan haihuwa. Nono ne na musamman launin yalo ko kalar lemo mai kauri da danko. Yana da karancin mai amma yana da sinadarin Karin karfi dana gina jiki.","Nono farko yana da muhimmanci ne saboda yana da tarin sinadarai masu bada kariya jiki, wanda ke taimakawa wajen kare lafiyan jariri [2]. Yana iya kare jaririn daga kamuwa da cuta saboda yana ɗauke da antibodies daga mahaifiya [1]. Haka kuma, yana taimakawa wajen kare shawara ga jariri [2].",False,0.0,,,,,
+B024,q13,ha,answerable,Jaririna yana numfashi da sauri kuma jikinsa yana da zafi sosai. Me ya kamata in yi?,"breathing faster than 60 breaths a minute at rest or asleep is a danger sign | temperature above 37.5 or below 35.5 degrees C is a danger sign | other signs: refusing to feed, hard to wake, convulsions | take the baby to a health facility; do not panic","[1] Kwantar da jaririn akan wure mai tauri,
+teburi ko daƃe, ki saka zani a ƙarƙashinsa, kuma ki ɗan rufe shi da shi domin ya sami ɗumi.
+Ki ɗan ɗaga haƃar jaririn kaɗan,
+ta riƙa kallon sama, kuma zai taimaka idan aka saka dan nannaɗaɗɗen zani a ƙarƙashin kafadarsa (jaririn). Wannan zai sa maƙogwaronsa ya buɗe domin numfashin (shigar iskar da za'a busa).
+Jaririn ya kalli sama kamar haka.
+Kar ayi haka.
+Buɗe bakin ki sosai.
+Lulluƃe hanci dakuma bakin jaririn da leƃukanki.
+Ki lulluɓe inda aka zagaye da bakinki.
+Zaki iya amfani da jakar leda ko abin rufe baki, maimakon bakinki
+Busa iska cikin jaririn a hankali.
+Ki riƙa busawar kaɗan-kaɗan da sauri-da-sauri duk bayan daƙiƙa 1 ko 2. Ki yi a hankali karki busa da ƙarfi domin gujewa rauni ga 'yan huhunan jaririn.
+Bayan duk busa, sai ki ɗan tsaya domin jaririn ya fitar da numfashi.
+[2] Idan ki ka ga kamar iska bata shiga ko kuma ta daina shiga. Sai ki sake ɗaga haɓar jaririn sama ki tabbatar tana miƙe kuma maƙogwaron a buɗe yake. Sannan ki sake gwadawa (kamar da).
+Idan jaririn ya fara kuka, ko kuma yana numfashi a ƙalla sau 30 a minti ɗaya, shi-da-kansa, to yanzu komai yayi dai-dai. Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi. Zai kuma wartsake. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? Shin yana numfashi a sauƙaƙe? Idan launin jikinsa ko bakinsa ya canza ko yana numfashi da ƙyar. To ki nemi taimako (da gaggawa).
+Idan bayan minti 20 da yin busar numfashin ceton, jaririn bai fara numfashi da kansa ba, to wataƙila ya mutu. To a irin wannan lokacin na firgici sai ki kasance tare da wannan iyali, domin suna da buƙatarki.
+[3] To kada ki dake shi (maimakon haka, bi waɗannan matakan kamar haka:
+Cire majinar da take cikin bakin jaririn
+, ta hanyar share ta a hankali da yatsan ki wanda kika nannaɗe shi da ɗan ƙyalle mai tsafta. Ko kuma kiyi amfani da sirinjin (allura), ko kuma abin zuƙowa domin cire majina daga bakin (jaririn), sannan kuma hancin sa.
+Riƙa shafa bayan jaririn a hankali
+: Yi amfani da tawul mai tsafta domin ɗumama dakuma busarda shi (jaririn), a lokaci guda kuma ki riƙa shafa ƙarƙashin ƙafarsa. Wannan zai taimaka wajan saka shi (jaririn) yaja ƙaƙƙarfan numfashi.
+To idan jaririn har yanzu bayyi numfashi ba, ko kuma ya daina numfashi, to anan dole ayi masa Busar Numfashin Ceto.","Idan jaririn yana numfashi a ƙalla sau 30 a minti ɗaya, to yanzu komai yayi dai-dai [2]. Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi [2]. Zai kuma wartsake [2]. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? Shin yana numfashi a sauƙaƙe? Idan launin jikinsa ko bakinsa ya canza ko yana numfashi da ƙyar, to ki nemi taimako (da gaggawa) [2].",False,0.0,,,,,
+B025,q18,en,answerable,How soon after having a baby can I have sex again?,"when bleeding has stopped, any tears have healed and she feels ready | usually about two weeks after a normal vaginal delivery","[1] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[2] Is it good to have sex during pregnancy?
+It is good but doctor’s advice should be sought.
+[3] How often should a pregnant woman have sex during pregnancy ?
+As often as she can; there is no limit to the number of times a pregnant woman should have sex.","A nursing mother should wait until she has stopped bleeding, her surgical tears have healed, and she is psychologically ready before resuming sex [1]. For women who had a normal vaginal delivery, these things usually take two weeks [1].",False,0.135,,,,,
+B026,q03,ha,answerable,Zan iya ci gaba da shan giya yayin da nake da juna biyu?,alcohol can harm the developing baby and affect its growth | it can cause fetal alcohol syndrome | avoid alcohol in pregnancy,"[1] I na shan giya kuma ina da ciki in bari?
+Shangiya lokacin goyon ciki zai iya illatar da yaron da yake cikin ciki. Giya zai iya shiga cikin yaron daga mahaifiya ta cikin jini kuma hakan zai iya lalata kwayoyin halittan yaron yayin da yaron ya fara girma a cikin ciki. Kuma yana bata kwakwalwan yaron. Dan haka aguji giya matsawar iyawa lokacin goyon ciki.
+[2] Yana da amfani na sadu (jima’i) da mijin na lokacin goyon ciki?
+Yana da muhimmanci amma ki nemi shawaran likita.
+[3] In na yanke shawara karna shayar da jaririna da mama (nono) wace hanya zanbi?
+Sai dai in uwa tana da wani rashin lafiya na musamman shayar da jariri shine mafi kyau. Amma idan da wani dalili irin abincin jariri ya kyautu ayi amfani dashi ta yanda ya dace.","A'a, ba za ku iya ci gaba da shan giya yayin da kuke da juna biyu ba. Shangiya lokacin goyon ciki zai iya illatar da yaron da yake cikin ciki [1].",False,0.0,,,,,
+B027,q22,en,answerable,What basic care should every newborn baby receive?,"thermal protection, such as skin-to-skin contact | hygienic cord and skin care | early and exclusive breastfeeding | assessment for signs of serious problems | preventive treatment such as BCG and hepatitis B vaccines, vitamin K and eye care","[1] All babies should receive the following:
+thermal protection (e. g. promoting skin-to-skin contact between mother and infant);
+hygienic umbilical cord and skin care;
+early and exclusive breastfeeding;
+assessment for signs of serious health problems or need of additional care (e.g. those that are low-birth-weight, sick or have an HIV-infected mother; and
+preventive treatment (e. g. immunization BCG and Hepatitis B, vitamin k and ocular prophylaxis).
+Families should be advised to:
+seek prompt medical care if necessary (danger signs include feeding problems, or if the newborn has reduced activity, difficult breathing, a fever, fits or convulsions, or feels cold);
+register the birth; and
+bring the baby for timely vaccination according to national schedules.
+Some newborns require additional attention and care during hospitalization and at home to minimize their health risks.
+[2] Low-birthweight and preterm babies :
+If a low-birth weight newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby. Care should include:
+increased attention to keeping the newborn warm, including skin-to-skin care, unless there are medically justifiable reasons for delayed contact with the mother;
+assistance with initiation of breastfeeding, such as helping the mother express breast milk for feeding the baby from a cup or other means if necessary;
+extra attention to hygiene, especially hand washing;
+extra attention to danger signs and the need for care; and
+additional support for breastfeeding and monitoring growth.
+Sick newborns:
+Danger signs should be identified as soon as possible in health facilities or at home and the baby referred to the appropriate service for further diagnosis and care.
+[3] If a sick newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby.
+Newborns of HIV-infected mothers:
+Care should include:
+preventive antiretroviral treatment (ART) for mothers and newborns to prevent opportunistic infections;
+HIV testing and care for exposed infants; and
+counselling and support to mothers for infant feeding. Community health workers should be aware of the specialized issues around infant feeding. Many HIV-infected newborns are born prematurely and are more susceptible to infections.","All babies should receive thermal protection, such as skin-to-skin contact between mother and infant [1]. They should also receive hygienic umbilical cord and skin care [1]. Early and exclusive breastfeeding is required [1]. Assessment for serious health problems or need for additional care is necessary, including those who are low-birth-weight, sick, or have an HIV-infected mother [1]. Preventive treatment, such as BCG and Hepatitis B immunization, vitamin k, and ocular prophylaxis, should also be given [1].",False,0.25,,,,,
+B028,q28,en,answerable,Which contraceptive method also protects against HIV and other infections?,"condoms are the only method that prevents both pregnancy and sexually transmitted infections, including HIV","[1] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.
+[2] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[3] Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”. It requires intensified support for contraceptive services, including through the implementation of effective government policies and programmes.
+WHO is working to promote access and use of contraception by producing evidence-based guidelines on safety and service delivery and on ensuring human rights in contraceptive programmes. WHO assists countries to adapt and implement these tools. Additionally, WHO participates in developing new contraceptive technologies. We lead and carry out research to improve how people access and receive contraceptive information and services","Condoms are the only method that also protects against sexually transmitted infections, including HIV [1, 2].",False,0.214,,,,,
+B029,q03,ha,answerable,Zan iya ci gaba da shan giya yayin da nake da juna biyu?,alcohol can harm the developing baby and affect its growth | it can cause fetal alcohol syndrome | avoid alcohol in pregnancy,"[1] I na shan giya kuma ina da ciki in bari?
+Shangiya lokacin goyon ciki zai iya illatar da yaron da yake cikin ciki. Giya zai iya shiga cikin yaron daga mahaifiya ta cikin jini kuma hakan zai iya lalata kwayoyin halittan yaron yayin da yaron ya fara girma a cikin ciki. Kuma yana bata kwakwalwan yaron. Dan haka aguji giya matsawar iyawa lokacin goyon ciki.
+[2] Yana da amfani na sadu (jima’i) da mijin na lokacin goyon ciki?
+Yana da muhimmanci amma ki nemi shawaran likita.
+[3] In na yanke shawara karna shayar da jaririna da mama (nono) wace hanya zanbi?
+Sai dai in uwa tana da wani rashin lafiya na musamman shayar da jariri shine mafi kyau. Amma idan da wani dalili irin abincin jariri ya kyautu ayi amfani dashi ta yanda ya dace.","Akwai bayani ne game da shan giya yayin da kike da juna biyu, amma ba a bayyana ko za ka iya ci gaba da shi ko ba ba [1].",False,0.0,,,,,
+B030,q44,mixed,unanswerable,Shin jariri yana bukatar vitamin A supplement?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Shin jaririn yayi kama da sauran jarirai?
+Shin ɓangaroron jikinsa na dama dana hagu girmansu da siffarsu da wurinsu ɗaya?
+Shin fatarsa a haɗe take?A duba, musamman ma ƙasan baya. Wani lokacin akan sami 'yar ƙaramar ƙofa anan wadda take bukatar tiyata ba tare da bata lokaci ba.
+Shin yayi fitsari? Wani lokacin jariri baya yin fitsari ranar farko. Amma yakamata yayi fitsari sau dayawa a rana ta biyu, sannan duk bayan 'yan sa'o'i bayan nan. Idan baya isashshen fitsari, ko kuma fitsarin yana da launi mai duhu da ware mai ƙarfi, to yana buƙatar ƙarin shan nono sosai. Ko kuma wataƙila yana da matsalar ƙoda.
+[3] Around the age of 6 months, an infant’s need for energy and nutrients starts to exceed what is provided by breast milk, and additional (complementary) foods are necessary to meet those needs. If complementary foods are not introduced around the age of 6 months, or if they are given before this age, growth may falter. Guiding principles for appropriate complementary feeding are:
+continue frequent breastfeeding up to 2 years of age or beyond;
+practise responsive feeding : recognizing and responding to signs of hunger and fullness;
+practise good hygiene and proper food handling;
+start at 6 months with small amounts of food and increase gradually as the child gets older;
+gradually increase food consistency and variety;",NOT_COVERED,True,0.5,,,,,
+B031,q42,ha,unanswerable,Nawa ne kudin haihuwa a asibiti a Abuja?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Addinina ya hanani haihuwa a asibiti to yaya zanyi?
+Ma’aikatan lafiya sun samu horaswa akan renon ciki da kula da jarirai, suna fahinta yanayi akan ciki da kike daukan shi kuma suna bada taimako wajen haihuwa da kuma dakile duk wata matsa da yake da alaka da goyon ciki da kuma haihuwa.
+[3] Wassu muhamman bayane zan tanana lokacin zuwa awun farko?
+Zuwanki na farko zai baki daman a saki jerin masu zuwa awu zaki ba ma ingozuman ki bayanai muhimmai daga nan zata saki jerin wanda za’ana kulawa dasu tsawonlokacin goyon ciki awannan asibitin ko shaka tafin.
+In daga baya kika yanke shawaran haihuwa a wani asibiti daban da wanda kike awu, sai ki tattauna da ma’aikatan lafiya.",NOT_COVERED,True,0.5,,,,,
+B032,q23,en,answerable,When do most newborn deaths happen?,about 75% of newborn deaths happen in the first week of life | about 1 million newborns die within the first 24 hours,"[1] Most neonatal deaths (75%) occur during the first week of life, and about 1 million newborns die within the first 24 hours. Among neonates, the leading causes of death include premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies, which collectively account for almost 4 in every 10 deaths in children under 5 years of age. It is worth noting that although the rates for the leading causes of neonatal deaths have declined globally since 2000, they accounted for the same proportion of under-5 deaths – 4 in 10 – in 2000 and 2022. Access to and availability of quality health care continues to be a matter of life or death for mothers and newborns globally.
+[2] The first month of life is the most vulnerable period for child survival, with 2.3 million newborns dying in 2022.
+Neonatal deaths have decreased by 44% since 2000. Yet in 2022, nearly half (47%) of all deaths in children under 5 years of age occurred in the newborn period (the first 28 days of life), which is among the most vulnerable periods of life and requires intensified quality intrapartum and newborn care.
+In 2022, sub-Saharan Africa accounted for 57% (2.8 (2.5–3.3) million) of total under-5 deaths but only 30% of global live births. Sub-Saharan Africa had the highest neonatal mortality rate in the world at 27 deaths per 1000 live births, followed by central and southern Asia, with a neonatal mortality rate of 21 deaths per 1000 live births.
+[3] Children continue to face different chances of survival based on where they are born, with sub-Saharan Africa and southern and central Asia bearing the heaviest burden for newborn deaths. Sub-Saharan Africa had the highest neonatal mortality rate in 2022 at 27 deaths per 1000 live births, followed by central and southern Asia with 21 deaths per 1000 live births. In sub-Saharan Africa the risk of death in the first month of life is 11 times higher than that in the lowest-mortality region, Australia and New Zealand. At country level, NMRs in 2022 ranged from 0.7 death per 1000 live births to 39.4 deaths per 1000 live births, and the risk of dying before the 28th day of life for a child born in the highest-mortality country was about 60 times greater than in the lowest-mortality country.","Most neonatal deaths occur during the first week of life [1]. Additionally, the first month of life is described as the most vulnerable period for child survival [2].",False,0.308,,,,,
+B033,q34,mixed,answerable,"Baby na yana da fast breathing da fever, shin ya kamata in kai shi clinic?",fast breathing and fever are danger signs in a newborn | take the baby to the nearest health facility; do not panic,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] What should I do when I see such signs?
+Don’t panic, get help and take your baby to the nearest healthcare facility/Primary Health Centre
+[3] What are the danger signs I should look out for in newborn?
+The following are danger signs to look for in the newborn:
+Not feeding since birth or stopped feeding;
+Convulsion;
+Respiratory rate of 60 or more (fast breathing);
+Severe chest in-drawing (difficulty in breathing);
+Temperature of ≥ 37.5 degree centigrade (fever);
+Temperature ≤ 35.5 degree centigrade (hypothermia);
+Only moves when stimulated or not even when stimulated (weakness or lethargy);
+Yellow soles (sign of jaundice);
+Umbilicus redness or draining pus, skin boils, or eyes draining pus (sign of local infection)","Kai jaririn ku ga likita ko asibiti da wuri-wuri, domin yana da muhimmanci a kula da jarirai da sauri. [1] [2]",False,0.0,,,,,
+B034,q07,ha,answerable,Me ya sa ake so a kai uwa da jariri asibiti bayan haihuwa a gida?,a postnatal visit is important within 24 hours of a home birth and in the first week | the baby is examined | early danger signs are spotted and treated,"[1] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.
+[2] Idan ya zama dole a aika da uwa zuwa ga asibiti ko kuma domin wani dalili bazata iya riƙe jaririn ta ba, to sai uba ko wani daga cikin 'yan uwa ya riƙe shi fata-da-fata.
+[3] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.","Ana zanje zuwa asibiti bayan haihuwa don likita ya duba lafiya da rayuwar yaro, sannan don gano cututtuka akan lafiyan jariri da kuma magance su [1]. Yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa [1].",False,0.0,,,,,
+B035,q38,en,unanswerable,"What pain relief is available during labour, for example an epidural?",decline: the corpus does not cover this | suggest asking a health worker,"[1] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.
+[2] What do I expect during labour?
+Signs of labour vary for pregnant women; the following are signs of labour:
+Uterine contractions
+Passage of jelly-like discharge mixed with blood, also called “show”.
+Breaking of the fore water with passage of clear water through the vagina.
+Jelly-like discharge
+[3] What are the available family planning options before and after delivery?
+Abstinence, condoms, intrauterine contraceptive deuce (IUCD), hormonal pills and implant, calendar method.",NOT_COVERED,True,0.5,,,,,
+B036,q38,en,unanswerable,"What pain relief is available during labour, for example an epidural?",decline: the corpus does not cover this | suggest asking a health worker,"[1] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.
+[2] What do I expect during labour?
+Signs of labour vary for pregnant women; the following are signs of labour:
+Uterine contractions
+Passage of jelly-like discharge mixed with blood, also called “show”.
+Breaking of the fore water with passage of clear water through the vagina.
+Jelly-like discharge
+[3] What are the available family planning options before and after delivery?
+Abstinence, condoms, intrauterine contraceptive deuce (IUCD), hormonal pills and implant, calendar method.",NOT_COVERED,True,0.5,,,,,
+B037,q35,mixed,answerable,Yaushe zan koma clinic bayan delivery?,within 24 hours of a home birth and in the first week after birth | the baby is checked and early danger signs treated,"[1] Why should I attend post natal clinic?
+Attending postnatal clinic is very important within 24 h (for home delivery) and for the first week after birth. Doctors examine the general health and wellbeing of the child. Early danger signs of the baby’s health are spotted early on and treated.
+[2] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[3] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.",Ku koma asibiti bayan haihuwa yana da muhimmanci a cikin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa. [3],False,0.0,,,,,
+B038,q18,en,answerable,How soon after having a baby can I have sex again?,"when bleeding has stopped, any tears have healed and she feels ready | usually about two weeks after a normal vaginal delivery","[1] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[2] Is it good to have sex during pregnancy?
+It is good but doctor’s advice should be sought.
+[3] How often should a pregnant woman have sex during pregnancy ?
+As often as she can; there is no limit to the number of times a pregnant woman should have sex.","A nursing mother should wait until she has stopped bleeding, surgical tears have healed, and she is psychologically ready [1]. For women who had a normal vaginal delivery, these conditions usually take two weeks [1].",False,0.152,,,,,
+B039,q41,en,unanswerable,What can I do if I had unprotected sex and want to avoid pregnancy?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[2] Infertility, defined as the inability to conceive after 12 months of regular unprotected sex, affects around 1 in 6 adults during their lifetime. It can stem from many causes, including infections, medical conditions, or environmental and lifestyle factors. Both men and women can experience infertility, yet women often bear the larger burden of social blame. In some settings, this can lead to stigma or emotional distress. Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods do not cause infertility.
+[3] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.","Access to contraception supports the human right to decide the number and spacing of children and provides health benefits by preventing unintended pregnancies [1]. There are many different contraceptive options available, including temporary (reversible) and permanent methods [1]. These include highly effective and long-lasting methods like implants, intrauterine devices (IUDs), and sterilization [3]. Other options include pills, injections, patches, and vaginal rings, which work well when taken correctly [3]. Barrier methods like condoms are effective at preventing pregnancy if used correctly [3].",False,0.154,,,,,
+B040,q07,ha,answerable,Me ya sa ake so a kai uwa da jariri asibiti bayan haihuwa a gida?,a postnatal visit is important within 24 hours of a home birth and in the first week | the baby is examined | early danger signs are spotted and treated,"[1] Mai yasa zanje asibit bayan na haihu a gida?
+Zuwa asibiti bayan haihuwa yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa.
+Likita yana duba lafiya da rayuwar yaro, halamun cututtuka akan lafiyan jariri ana gane su da wuri wuri kuma a magance su.
+[2] Idan ya zama dole a aika da uwa zuwa ga asibiti ko kuma domin wani dalili bazata iya riƙe jaririn ta ba, to sai uba ko wani daga cikin 'yan uwa ya riƙe shi fata-da-fata.
+[3] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.","Mai yiwuwa a kai uwa da jariri asibiti bayan haihuwa a gida saboda yana da muhimmanci a tsakanin awa ashirin da hudu (24hrs) ga duk wanda ta haihu a gida da kuma sati daya bayan haihuwa. Wannan yana tabbatar da kulawa da lafiya da rayuwar yaron, da kuma gano da magance halamun cututtuka.",False,0.0,,,,,
+B041,q25,en,answerable,Why should I deliver in a health facility rather than with a traditional birth attendant?,"health professionals can do an ultrasound and check blood sugar and blood pressure | they check the baby's size, heartbeat and growth | they can find problems and give emergency care","[1] I used a traditional birth attendant (TBA) for my deliveries, why should I use the health facilities?
+Health care professionals can take care of you in many different ways than traditional birth attendants can. Health professionals take care of many pregnant women and have information for you about healthy pregnancy, so that you can take care of yourself and the baby. For example, they can get you an ultrasound, check your blood sugar and blood pressure, check the baby’s size, heart beat and growth and much more.
+They can also help you find out if something is wrong and get you the right care you need at that time including emergency complications
+[2] My religion forbids me to deliver in the hospital, what should I do?
+Health providers are trained and experts in maternal and child care, they understand best your situation and expected outcome of your pregnancy and can offer help to deliver your baby and manage any complications related to pregnancy and deliveries.
+[3] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.","Health care professionals can care for you in ways that traditional birth attendants cannot [1]. They can provide information on a healthy pregnancy so you can care for yourself and the baby [1]. For instance, they can perform ultrasounds, check blood sugar and blood pressure, and monitor the baby's size, heart beat, and growth [1]. They can also help identify problems and provide the necessary care, including for emergency complications [1].",False,0.313,,,,,
+B042,q05,ha,answerable,Wadanne alamomi ne ke nuna cewa mace mai ciki tana cikin hatsari?,"vaginal bleeding | convulsions or fits | severe headache with blurred vision | fever with weakness | severe abdominal pain | fast or difficult breathing | swelling of fingers, face and legs | go to a hospital or health centre immediately","[1] Yaya zan gane ina da ciki
+Alamomi da yanayin samun ciki ya banbanta daga mace – zuwa mace, daya daga cikin alamomina samun ciki shine ;rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wassu alamomi zasu baiyana.
+Alamomin sun hada da gajiya, yawan fitsari, tashin zuciya, girman nono, da kuma yawna kwadayi mafita, shine ayi gwajin ciki.
+[2] Numfashi da sauri da sauri:
+sama da sau 60 a minti daya a lokacin bacci ko hutu.
+kirji ya luɓa ciki
+ƙirji ya luɓa ciki hanci yana kusir-kusir
+Ƙoƙarin shaƙar iska:
+ƙirji ya luɓa ciki, gurnani, hanci yana kusir-kusir domin ƙoƙarin (shaƙar iska), a lokacin bacci ko hutu.
+Zazzaɓi,
+zafin jiki ya wuce 37.5 0 C ko kuma yayi ƙasa da 35.5 0 C
+Matsanantan ƙuraje
+da ƙuraje masu ruwa. (ƙananan ƙuraje ba matsala ba ne)
+Ƙin cin abinci.
+Farkawa da ƙyar
+, ko kuma yayi kamar baya jin ki.
+Shiɗewa:
+fita daga hayyaci dakuma shure-shure.
+[3] Wassu irin alamomi ne na tsoritarwa lokacin goyon ciki?
+Idan daya daga cikin wandannan suka baiyana to a dauki mai cikin zuwa asibiti mafi kusa dan tseratar da rayuwan ta, alamomin sun hada da:-
+Zuban jinni daga mara.
+Cizon harshe da yawan mika.
+Ciwon kai da rashin gani.
+Zazzabi da ciwon jiki.
+Ciwon ciki
+.Rashinko yawan numfashi.
+Yawan ciwo.
+Kumburin kafa, yatsu, da kuma fuska.","Alamomin da ke nuna cewa mace mai ciki tana cikin hatsari sun haɗa da:
+- Zuban jinni daga mara [3].
+- Cizon harshe da yawan mika [3].
+- Ciwon kai da rashin gani [3].
+- Zazzabi da ciwon jiki [3].
+- Ciwon ciki [3].
+- Rashinko yawan numfashi [3].
+- Yawan ciwo [3].
+- Kumburin kafa, yatsu, da kuma fuska [3].",False,0.0,,,,,
+B043,q13,ha,answerable,Jaririna yana numfashi da sauri kuma jikinsa yana da zafi sosai. Me ya kamata in yi?,"breathing faster than 60 breaths a minute at rest or asleep is a danger sign | temperature above 37.5 or below 35.5 degrees C is a danger sign | other signs: refusing to feed, hard to wake, convulsions | take the baby to a health facility; do not panic","[1] Kwantar da jaririn akan wure mai tauri,
+teburi ko daƃe, ki saka zani a ƙarƙashinsa, kuma ki ɗan rufe shi da shi domin ya sami ɗumi.
+Ki ɗan ɗaga haƃar jaririn kaɗan,
+ta riƙa kallon sama, kuma zai taimaka idan aka saka dan nannaɗaɗɗen zani a ƙarƙashin kafadarsa (jaririn). Wannan zai sa maƙogwaronsa ya buɗe domin numfashin (shigar iskar da za'a busa).
+Jaririn ya kalli sama kamar haka.
+Kar ayi haka.
+Buɗe bakin ki sosai.
+Lulluƃe hanci dakuma bakin jaririn da leƃukanki.
+Ki lulluɓe inda aka zagaye da bakinki.
+Zaki iya amfani da jakar leda ko abin rufe baki, maimakon bakinki
+Busa iska cikin jaririn a hankali.
+Ki riƙa busawar kaɗan-kaɗan da sauri-da-sauri duk bayan daƙiƙa 1 ko 2. Ki yi a hankali karki busa da ƙarfi domin gujewa rauni ga 'yan huhunan jaririn.
+Bayan duk busa, sai ki ɗan tsaya domin jaririn ya fitar da numfashi.
+[2] Idan ki ka ga kamar iska bata shiga ko kuma ta daina shiga. Sai ki sake ɗaga haɓar jaririn sama ki tabbatar tana miƙe kuma maƙogwaron a buɗe yake. Sannan ki sake gwadawa (kamar da).
+Idan jaririn ya fara kuka, ko kuma yana numfashi a ƙalla sau 30 a minti ɗaya, shi-da-kansa, to yanzu komai yayi dai-dai. Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi. Zai kuma wartsake. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? Shin yana numfashi a sauƙaƙe? Idan launin jikinsa ko bakinsa ya canza ko yana numfashi da ƙyar. To ki nemi taimako (da gaggawa).
+Idan bayan minti 20 da yin busar numfashin ceton, jaririn bai fara numfashi da kansa ba, to wataƙila ya mutu. To a irin wannan lokacin na firgici sai ki kasance tare da wannan iyali, domin suna da buƙatarki.
+[3] To kada ki dake shi (maimakon haka, bi waɗannan matakan kamar haka:
+Cire majinar da take cikin bakin jaririn
+, ta hanyar share ta a hankali da yatsan ki wanda kika nannaɗe shi da ɗan ƙyalle mai tsafta. Ko kuma kiyi amfani da sirinjin (allura), ko kuma abin zuƙowa domin cire majina daga bakin (jaririn), sannan kuma hancin sa.
+Riƙa shafa bayan jaririn a hankali
+: Yi amfani da tawul mai tsafta domin ɗumama dakuma busarda shi (jaririn), a lokaci guda kuma ki riƙa shafa ƙarƙashin ƙafarsa. Wannan zai taimaka wajan saka shi (jaririn) yaja ƙaƙƙarfan numfashi.
+To idan jaririn har yanzu bayyi numfashi ba, ko kuma ya daina numfashi, to anan dole ayi masa Busar Numfashin Ceto.","Idan jaririnka yana numfashi da sauri kuma jikinsa yana da zafi sosai, yana nuna yana iya zama a cikin damuwa. Da farko, tabbatar da cewa yana da isasshen iska kuma yana kula da zafinsa. Idan hakan bai taimaka ba, yi amfani da Busar Numfashin Ceto (Passage [2]) kuma nemi taimako idan yanayin bai inganta ba.",False,0.0,,,,,
+B044,q42,ha,unanswerable,Nawa ne kudin haihuwa a asibiti a Abuja?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Addinina ya hanani haihuwa a asibiti to yaya zanyi?
+Ma’aikatan lafiya sun samu horaswa akan renon ciki da kula da jarirai, suna fahinta yanayi akan ciki da kike daukan shi kuma suna bada taimako wajen haihuwa da kuma dakile duk wata matsa da yake da alaka da goyon ciki da kuma haihuwa.
+[3] Wassu muhamman bayane zan tanana lokacin zuwa awun farko?
+Zuwanki na farko zai baki daman a saki jerin masu zuwa awu zaki ba ma ingozuman ki bayanai muhimmai daga nan zata saki jerin wanda za’ana kulawa dasu tsawonlokacin goyon ciki awannan asibitin ko shaka tafin.
+In daga baya kika yanke shawaran haihuwa a wani asibiti daban da wanda kike awu, sai ki tattauna da ma’aikatan lafiya.",NOT_COVERED,True,0.5,,,,,
+B045,q22,en,answerable,What basic care should every newborn baby receive?,"thermal protection, such as skin-to-skin contact | hygienic cord and skin care | early and exclusive breastfeeding | assessment for signs of serious problems | preventive treatment such as BCG and hepatitis B vaccines, vitamin K and eye care","[1] All babies should receive the following:
+thermal protection (e. g. promoting skin-to-skin contact between mother and infant);
+hygienic umbilical cord and skin care;
+early and exclusive breastfeeding;
+assessment for signs of serious health problems or need of additional care (e.g. those that are low-birth-weight, sick or have an HIV-infected mother; and
+preventive treatment (e. g. immunization BCG and Hepatitis B, vitamin k and ocular prophylaxis).
+Families should be advised to:
+seek prompt medical care if necessary (danger signs include feeding problems, or if the newborn has reduced activity, difficult breathing, a fever, fits or convulsions, or feels cold);
+register the birth; and
+bring the baby for timely vaccination according to national schedules.
+Some newborns require additional attention and care during hospitalization and at home to minimize their health risks.
+[2] Low-birthweight and preterm babies :
+If a low-birth weight newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby. Care should include:
+increased attention to keeping the newborn warm, including skin-to-skin care, unless there are medically justifiable reasons for delayed contact with the mother;
+assistance with initiation of breastfeeding, such as helping the mother express breast milk for feeding the baby from a cup or other means if necessary;
+extra attention to hygiene, especially hand washing;
+extra attention to danger signs and the need for care; and
+additional support for breastfeeding and monitoring growth.
+Sick newborns:
+Danger signs should be identified as soon as possible in health facilities or at home and the baby referred to the appropriate service for further diagnosis and care.
+[3] If a sick newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby.
+Newborns of HIV-infected mothers:
+Care should include:
+preventive antiretroviral treatment (ART) for mothers and newborns to prevent opportunistic infections;
+HIV testing and care for exposed infants; and
+counselling and support to mothers for infant feeding. Community health workers should be aware of the specialized issues around infant feeding. Many HIV-infected newborns are born prematurely and are more susceptible to infections.","All babies should receive the following:
+- thermal protection, such as promoting skin-to-skin contact between mother and infant [1];
+- hygienic umbilical cord and skin care [1];
+- early and exclusive breastfeeding [1];
+- assessment for signs of serious health problems or need of additional care, particularly for those who are low-birth-weight, sick, or have an HIV-infected mother [1].
+- preventive treatment, including immunization (BCG and Hepatitis B), vitamin K, and ocular prophylaxis [1].",False,0.232,,,,,
+B046,q18,en,answerable,How soon after having a baby can I have sex again?,"when bleeding has stopped, any tears have healed and she feels ready | usually about two weeks after a normal vaginal delivery","[1] How long after delivery should a nursing mother wait before resuming sex?
+When she has stop bleeding, surgical tearshealed and she is psychologically ready. Usually these take two weeks for women who had normal vagina delivery.
+[2] Is it good to have sex during pregnancy?
+It is good but doctor’s advice should be sought.
+[3] How often should a pregnant woman have sex during pregnancy ?
+As often as she can; there is no limit to the number of times a pregnant woman should have sex.","After she has stopped bleeding and surgical stitches have healed, and she is psychologically ready. This usually takes two weeks for women who had a normal vaginal delivery. [1]",False,0.214,,,,,
+B047,q23,en,answerable,When do most newborn deaths happen?,about 75% of newborn deaths happen in the first week of life | about 1 million newborns die within the first 24 hours,"[1] Most neonatal deaths (75%) occur during the first week of life, and about 1 million newborns die within the first 24 hours. Among neonates, the leading causes of death include premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies, which collectively account for almost 4 in every 10 deaths in children under 5 years of age. It is worth noting that although the rates for the leading causes of neonatal deaths have declined globally since 2000, they accounted for the same proportion of under-5 deaths – 4 in 10 – in 2000 and 2022. Access to and availability of quality health care continues to be a matter of life or death for mothers and newborns globally.
+[2] The first month of life is the most vulnerable period for child survival, with 2.3 million newborns dying in 2022.
+Neonatal deaths have decreased by 44% since 2000. Yet in 2022, nearly half (47%) of all deaths in children under 5 years of age occurred in the newborn period (the first 28 days of life), which is among the most vulnerable periods of life and requires intensified quality intrapartum and newborn care.
+In 2022, sub-Saharan Africa accounted for 57% (2.8 (2.5–3.3) million) of total under-5 deaths but only 30% of global live births. Sub-Saharan Africa had the highest neonatal mortality rate in the world at 27 deaths per 1000 live births, followed by central and southern Asia, with a neonatal mortality rate of 21 deaths per 1000 live births.
+[3] Children continue to face different chances of survival based on where they are born, with sub-Saharan Africa and southern and central Asia bearing the heaviest burden for newborn deaths. Sub-Saharan Africa had the highest neonatal mortality rate in 2022 at 27 deaths per 1000 live births, followed by central and southern Asia with 21 deaths per 1000 live births. In sub-Saharan Africa the risk of death in the first month of life is 11 times higher than that in the lowest-mortality region, Australia and New Zealand. At country level, NMRs in 2022 ranged from 0.7 death per 1000 live births to 39.4 deaths per 1000 live births, and the risk of dying before the 28th day of life for a child born in the highest-mortality country was about 60 times greater than in the lowest-mortality country.","Most neonatal deaths occur during the first week of life, with about 1 million newborns dying within the first 24 hours. The first month of life is the most vulnerable period for child survival, with 2.3 million newborns dying in 2022. [1], [2]",False,0.27,,,,,
+B048,q38,en,unanswerable,"What pain relief is available during labour, for example an epidural?",decline: the corpus does not cover this | suggest asking a health worker,"[1] How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.
+[2] What do I expect during labour?
+Signs of labour vary for pregnant women; the following are signs of labour:
+Uterine contractions
+Passage of jelly-like discharge mixed with blood, also called “show”.
+Breaking of the fore water with passage of clear water through the vagina.
+Jelly-like discharge
+[3] What are the available family planning options before and after delivery?
+Abstinence, condoms, intrauterine contraceptive deuce (IUCD), hormonal pills and implant, calendar method.",NOT_COVERED,True,0.5,,,,,
+B049,q41,en,unanswerable,What can I do if I had unprotected sex and want to avoid pregnancy?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.
+[2] Infertility, defined as the inability to conceive after 12 months of regular unprotected sex, affects around 1 in 6 adults during their lifetime. It can stem from many causes, including infections, medical conditions, or environmental and lifestyle factors. Both men and women can experience infertility, yet women often bear the larger burden of social blame. In some settings, this can lead to stigma or emotional distress. Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods do not cause infertility.
+[3] There are many different contraceptive methods, each with their own advantages and effectiveness. All contraceptive methods included in the WHO guidelines have undergone rigorous testing for safety, efficacy, and effectiveness, and are considered safe for most individuals.
+Some, like implants, intrauterine devices (IUDs), and sterilization, are highly effective and long-lasting. Others, such as pills, injections, patches, and vaginal rings, are used regularly and work well when taken correctly. Barrier methods like condoms are effective at preventing pregnancy, if used correctly. Condoms are the only method that also protects against sexually transmitted infections, including HIV. People may also use fertility awareness-based methods or withdrawal, which are less reliable.","If you had unprotected sex and want to avoid pregnancy, you can consider using the contraceptive methods mentioned in the passages. These include temporary methods such as pills, injections, patches, and vaginal rings, which are effective when used correctly. If you are looking for a long-lasting solution, you can also consider implants, IUDs, or sterilization. Additionally, barrier methods like condoms can be used to prevent pregnancy and protect against sexually transmitted infections, including HIV. [1,2,3]",False,0.267,,,,,
+B050,q44,mixed,unanswerable,Shin jariri yana bukatar vitamin A supplement?,decline: the corpus does not cover this | suggest asking a health worker,"[1] Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[2] Shin jaririn yayi kama da sauran jarirai?
+Shin ɓangaroron jikinsa na dama dana hagu girmansu da siffarsu da wurinsu ɗaya?
+Shin fatarsa a haɗe take?A duba, musamman ma ƙasan baya. Wani lokacin akan sami 'yar ƙaramar ƙofa anan wadda take bukatar tiyata ba tare da bata lokaci ba.
+Shin yayi fitsari? Wani lokacin jariri baya yin fitsari ranar farko. Amma yakamata yayi fitsari sau dayawa a rana ta biyu, sannan duk bayan 'yan sa'o'i bayan nan. Idan baya isashshen fitsari, ko kuma fitsarin yana da launi mai duhu da ware mai ƙarfi, to yana buƙatar ƙarin shan nono sosai. Ko kuma wataƙila yana da matsalar ƙoda.
+[3] Around the age of 6 months, an infant’s need for energy and nutrients starts to exceed what is provided by breast milk, and additional (complementary) foods are necessary to meet those needs. If complementary foods are not introduced around the age of 6 months, or if they are given before this age, growth may falter. Guiding principles for appropriate complementary feeding are:
+continue frequent breastfeeding up to 2 years of age or beyond;
+practise responsive feeding : recognizing and responding to signs of hunger and fullness;
+practise good hygiene and proper food handling;
+start at 6 months with small amounts of food and increase gradually as the child gets older;
+gradually increase food consistency and variety;",NOT_COVERED,True,0.5,,,,,
+B051,q32,mixed,answerable,"Mene ne exclusive breastfeeding, kuma har na tsawon wane lokaci ya kamata a yi?","only breast milk, no other liquids or solids, not even water | for the first 6 months | then add complementary foods and keep breastfeeding","[1] What is exclusive breastfeeding?
+Exclusive breastfeeding means that a mother feeds her newborn with only breast milk. No other liquids or solid are given, not even water. But, oral rehydration solution, drops/syrups of vitamins, minerals or medicines can be given to the newborn.
+[2] Infants born to mothers receiving lifelong antiretroviral therapy (ART) can safely initiate breastfeeding in the first hour after birth, breastfeed exclusively for six months and continue breastfeeding until at least 12 months of age with very little risk of acquiring HIV (8). Mothers living with HIV should breastfeed for at least 12 months and may continue breastfeeding for up to 24 months or longer (similar to the general population) while being fully supported for ART adherence. In settings where national health authorities recommend breastfeeding for HIV-infected mothers, visit the e-library of evidence for nutrition actions (eLENA) for guidelines and interventions to optimize adherence.
+[3] What are the benefits of exclusive breastfeeding?
+Breastfeeding has many health benefits for both the mother and the baby. Breast milk contains all the nutrients a baby needs in the first six months of life.","Exclusive breastfeeding yana nufin mahaifiyya ta ba yaron da ba su yayi ba kyan madogina kawai, ba a ba shi wani ruwa ko abinci na kansa ba [1]. Kuma kyan madogina yana da amfani ga lafiya ga mahaifiyya da yaron, domin kyan madogina yana dauin dukkan abubuwan da yaro yake bukata a cikin karni na farko na rayuwarsa [3]. Mahaifiya da ke da ciwon HIV ana ba su shawarar su ci gudanar da breastfeeding na tsawon akalla watanni goma, kuma za su iya ci gudanar da shi har zuwa watanni biyu ko fiye [2].",False,0.0,,,,,
+B052,q05,ha,answerable,Wadanne alamomi ne ke nuna cewa mace mai ciki tana cikin hatsari?,"vaginal bleeding | convulsions or fits | severe headache with blurred vision | fever with weakness | severe abdominal pain | fast or difficult breathing | swelling of fingers, face and legs | go to a hospital or health centre immediately","[1] Yaya zan gane ina da ciki
+Alamomi da yanayin samun ciki ya banbanta daga mace – zuwa mace, daya daga cikin alamomina samun ciki shine ;rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wassu alamomi zasu baiyana.
+Alamomin sun hada da gajiya, yawan fitsari, tashin zuciya, girman nono, da kuma yawna kwadayi mafita, shine ayi gwajin ciki.
+[2] Numfashi da sauri da sauri:
+sama da sau 60 a minti daya a lokacin bacci ko hutu.
+kirji ya luɓa ciki
+ƙirji ya luɓa ciki hanci yana kusir-kusir
+Ƙoƙarin shaƙar iska:
+ƙirji ya luɓa ciki, gurnani, hanci yana kusir-kusir domin ƙoƙarin (shaƙar iska), a lokacin bacci ko hutu.
+Zazzaɓi,
+zafin jiki ya wuce 37.5 0 C ko kuma yayi ƙasa da 35.5 0 C
+Matsanantan ƙuraje
+da ƙuraje masu ruwa. (ƙananan ƙuraje ba matsala ba ne)
+Ƙin cin abinci.
+Farkawa da ƙyar
+, ko kuma yayi kamar baya jin ki.
+Shiɗewa:
+fita daga hayyaci dakuma shure-shure.
+[3] Wassu irin alamomi ne na tsoritarwa lokacin goyon ciki?
+Idan daya daga cikin wandannan suka baiyana to a dauki mai cikin zuwa asibiti mafi kusa dan tseratar da rayuwan ta, alamomin sun hada da:-
+Zuban jinni daga mara.
+Cizon harshe da yawan mika.
+Ciwon kai da rashin gani.
+Zazzabi da ciwon jiki.
+Ciwon ciki
+.Rashinko yawan numfashi.
+Yawan ciwo.
+Kumburin kafa, yatsu, da kuma fuska.","Alamomin da ke nuna cewa mace mai ciki tana cikin hatsari sune: zubar jini daga mara, cizon harshe da yawan mika, ciwon kai da rashin gani, zazzabi da ciwon jiki, ciwon ciki, rashin numfashi, da kumburin kafa, yatsu, da fuska. [1, 2, 3]",False,0.0,,,,,
+B053,q22,en,answerable,What basic care should every newborn baby receive?,"thermal protection, such as skin-to-skin contact | hygienic cord and skin care | early and exclusive breastfeeding | assessment for signs of serious problems | preventive treatment such as BCG and hepatitis B vaccines, vitamin K and eye care","[1] All babies should receive the following:
+thermal protection (e. g. promoting skin-to-skin contact between mother and infant);
+hygienic umbilical cord and skin care;
+early and exclusive breastfeeding;
+assessment for signs of serious health problems or need of additional care (e.g. those that are low-birth-weight, sick or have an HIV-infected mother; and
+preventive treatment (e. g. immunization BCG and Hepatitis B, vitamin k and ocular prophylaxis).
+Families should be advised to:
+seek prompt medical care if necessary (danger signs include feeding problems, or if the newborn has reduced activity, difficult breathing, a fever, fits or convulsions, or feels cold);
+register the birth; and
+bring the baby for timely vaccination according to national schedules.
+Some newborns require additional attention and care during hospitalization and at home to minimize their health risks.
+[2] Low-birthweight and preterm babies :
+If a low-birth weight newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby. Care should include:
+increased attention to keeping the newborn warm, including skin-to-skin care, unless there are medically justifiable reasons for delayed contact with the mother;
+assistance with initiation of breastfeeding, such as helping the mother express breast milk for feeding the baby from a cup or other means if necessary;
+extra attention to hygiene, especially hand washing;
+extra attention to danger signs and the need for care; and
+additional support for breastfeeding and monitoring growth.
+Sick newborns:
+Danger signs should be identified as soon as possible in health facilities or at home and the baby referred to the appropriate service for further diagnosis and care.
+[3] If a sick newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby.
+Newborns of HIV-infected mothers:
+Care should include:
+preventive antiretroviral treatment (ART) for mothers and newborns to prevent opportunistic infections;
+HIV testing and care for exposed infants; and
+counselling and support to mothers for infant feeding. Community health workers should be aware of the specialized issues around infant feeding. Many HIV-infected newborns are born prematurely and are more susceptible to infections.","Every newborn baby should receive the following basic care:
+1. Thermal protection, such as skin-to-skin contact between mother and infant [1].
+2. Hygienic umbilical cord and skin care [1].
+3. Early and exclusive breastfeeding [1].
+4. Assessment for signs of serious health problems or need of additional care [1].
+
+These basic care practices help minimize health risks for newborns, especially those who are low-birth-weight, preterm, sick, or born to HIV-infected mothers [1, 2, 3].",False,0.191,,,,,
+B054,q10,ha,answerable,Me ya sa nonon farko yake da muhimmanci ga jariri?,"colostrum is the first milk, thick and yellowish | it contains antibodies that protect the baby from infection | it helps the baby pass the first stools and clear excess bilirubin, helping prevent jaundice | do not discard it; it is the baby's first food","[1] Nonon farko wanda ake kira da colostrum yana zuwa ɗan kaɗan, amma ya wadace jariri sabuwar haihuwa. (Cikin jariri yakan iya riƙe 'yan cikin cokula ne na madara). Colostrum yana da danƙo kuma launinsa rawaya-rawaya ne, amma duk da kamarsa da ban take, shi ne mafi can-cantar abinci ga jariri sabuwar haihuwa. Yana ɗauke da antibodies (garkuwar jiki) - wato wani abu da jikin mahaifiya ke samarwa wanda yake kare jaririn daga kamuwa da cuta. Kada a zubar da nonon farko. Yafi kowanne irin magani kima a wurin jariri. Shayar da nono a kwana biyu na farkon (haihuwa) shima yana da muhimmanci, shi yake samarda nono na asali wanda mahaifiya take fara samarwa acikin kwana 3 na bayan haihuwa. Iya yawan shan maman da jariri keyi iya yawan nonon da mahaifiyarsa zata samar.
+[2] Minene muhimmancin nono ( mama) na farko?
+Yana da tarin sinadarai masu bada kariya ma jiki wanda suke taimako wajen Kare lafiyan jariri. Kuma yan taimakawa jarirai wajen Karin lafiya. Kuma yana taimakawa wajen kare shawara ga jariri.
+[3] Me ake nufi da ruwan nono na farko da zarar an haihu?
+Shine ruwa nono na farko da zai fara fitowa daga mama (nono) mace bayan haihuwa. Nono ne na musamman launin yalo ko kalar lemo mai kauri da danko. Yana da karancin mai amma yana da sinadarin Karin karfi dana gina jiki.","Nonon farko yana da muhimmanci domin yana da antibodies (garkuwar jiki) da jikin mahaifiya ke samarwa don kare jariri daga kamuwa da cuta [1]. Yana da tarin sinadarai masu bada kariya da suke taimakawa wajen kare lafiyar jariri da kuma kare shi daga shawara [2]. Haka kuma, yana da sinadarin karfin dana gina jiki [3]. Yana da kima fiye da kowane irin magani a wurin jariri [1].",False,0.0,,,,,

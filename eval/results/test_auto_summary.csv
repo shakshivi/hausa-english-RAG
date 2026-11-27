@@ -1,0 +1,2 @@
+﻿split,model,retriever,k,min_score,total_questions,answerable_n,false_refusals,unanswerable_n,unanswerable_abstained,mean_english_share_ha_mixed,mean_latency_s
+test,natlas-8b,bge-m3,3,0.6,26,21,5,5,5,0.0234,5.47

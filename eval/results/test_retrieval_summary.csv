@@ -1,0 +1,8 @@
+﻿model,gold_view,group,n,R@1,R@3,R@5,R@10,MRR@10,top1_same_lang
+bge-m3,any-language,ha,9,0.778,0.889,0.889,1.0,0.852,1.0
+bge-m3,any-language,en,8,0.75,1.0,1.0,1.0,0.875,1.0
+bge-m3,any-language,mixed,4,1.0,1.0,1.0,1.0,1.0,0.0
+bge-m3,any-language,ALL,21,0.81,0.952,0.952,1.0,0.889,0.81
+bge-m3,same-language,ha,9,0.778,0.889,0.889,1.0,0.852,1.0
+bge-m3,same-language,en,8,0.75,1.0,1.0,1.0,0.875,1.0
+bge-m3,same-language,ALL,17,0.765,0.941,0.941,1.0,0.863,1.0

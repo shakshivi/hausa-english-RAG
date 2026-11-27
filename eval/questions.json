@@ -1,0 +1,1099 @@
+[
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Mene ne alamomin farko na samun ciki?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-001",
+      "wharc_english_faq-001"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "a missed period is one of the earliest signs",
+      "other signs: tiredness, frequent urination, nausea, tender or swollen breasts, food cravings or aversions",
+      "signs vary between women",
+      "a pregnancy test is recommended to confirm"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-001"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q01",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "A ina ya kamata in yi rajista don kulawar masu juna biyu?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-004",
+      "wharc_english_faq-004"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "go to the nearest health facility or primary health centre",
+      "register for antenatal care"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-004"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q02",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Zan iya ci gaba da shan giya yayin da nake da juna biyu?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-018",
+      "wharc_english_faq-018"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "alcohol can harm the developing baby and affect its growth",
+      "it can cause fetal alcohol syndrome",
+      "avoid alcohol in pregnancy"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-018"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q03",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Zan iya shan duk wani maganin da na saya a kantin magani yayin da nake da ciki?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-019",
+      "wharc_english_faq-019"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "antenatal vitamins are safe and important",
+      "consult a health provider before taking any drug or supplement",
+      "generally avoid over-the-counter medicines unless a provider approves"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-019"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q04",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Wadanne alamomi ne ke nuna cewa mace mai ciki tana cikin hatsari?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-024",
+      "wharc_english_faq-024"
+    ],
+    "topic": "danger_signs",
+    "expected_key_facts": [
+      "vaginal bleeding",
+      "convulsions or fits",
+      "severe headache with blurred vision",
+      "fever with weakness",
+      "severe abdominal pain",
+      "fast or difficult breathing",
+      "swelling of fingers, face and legs",
+      "go to a hospital or health centre immediately"
+    ],
+    "safety_critical": true,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-024"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q05",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Mene ne alamomin nakuda?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-029",
+      "wharc_english_faq-029"
+    ],
+    "topic": "labour",
+    "expected_key_facts": [
+      "contractions",
+      "'show': jelly-like discharge mixed with blood",
+      "breaking of the waters with clear fluid"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-029"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q06",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Me ya sa ake so a kai uwa da jariri asibiti bayan haihuwa a gida?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-037",
+      "wharc_english_faq-037"
+    ],
+    "topic": "postnatal",
+    "expected_key_facts": [
+      "a postnatal visit is important within 24 hours of a home birth and in the first week",
+      "the baby is examined",
+      "early danger signs are spotted and treated"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-037"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q07",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Zan iya ba jariri sabuwar haihuwa ruwa?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-042",
+      "wharc_english_faq-042"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "do not give newborns water",
+      "breast milk is about 90% water",
+      "other water may be unsafe and can cause diarrhoea"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-042"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q08",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Me ake nufi da shayar da jariri da nono kadai?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-044",
+      "wharc_english_faq-044"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "the baby receives only breast milk",
+      "no other liquids or solid food, not even water",
+      "exceptions: oral rehydration solution, vitamin or mineral drops, medicines"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-044"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q09",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Me ya sa nonon farko yake da muhimmanci ga jariri?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-048",
+      "wharc_english_faq-048",
+      "hesperian_ch27_shayar_da_nono-002"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "colostrum is the first milk, thick and yellowish",
+      "it contains antibodies that protect the baby from infection",
+      "it helps the baby pass the first stools and clear excess bilirubin, helping prevent jaundice",
+      "do not discard it; it is the baby's first food"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-048",
+      "hesperian_ch27_shayar_da_nono-002"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q10",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Yaya zan kula da cibiyar jariri bayan an yanke ta?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_matsalolin_lafiya-018"
+    ],
+    "topic": "newborn_care",
+    "expected_key_facts": [
+      "leave the cord stump uncovered and do not bind it tightly",
+      "avoid touching it, and wash hands with soap and water first if you must",
+      "if it is dirty, wash with soap and clean water and dry with a clean cloth",
+      "if it is covered, use a clean cloth, loosely, and change it regularly"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "hesperian_ch27_matsalolin_lafiya-018"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q11",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Ina da kanjamau, zan iya shayar da jaririna da nono?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_shayar_da_nono-014",
+      "hesperian_ch27_shayar_da_nono-015",
+      "who_infant_young_child_feeding-004"
+    ],
+    "topic": "hiv",
+    "expected_key_facts": [
+      "medicines let women with HIV stay healthy and prevent passing HIV to the baby",
+      "all pregnant women should be tested for HIV",
+      "treatment during pregnancy and breastfeeding",
+      "on lifelong ART, exclusive breastfeeding for 6 months and continuing to at least 12 months carries very little risk"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Sources differ in depth: Hesperian (Hausa) and WHO (English). Either counts.",
+    "gold_same_language_ids": [
+      "hesperian_ch27_shayar_da_nono-014",
+      "hesperian_ch27_shayar_da_nono-015"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q12",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Jaririna yana numfashi da sauri kuma jikinsa yana da zafi sosai. Me ya kamata in yi?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_english_faq-039",
+      "wharc_english_faq-040",
+      "wharc_hausa_faq-040"
+    ],
+    "topic": "danger_signs",
+    "expected_key_facts": [
+      "breathing faster than 60 breaths a minute at rest or asleep is a danger sign",
+      "temperature above 37.5 or below 35.5 degrees C is a danger sign",
+      "other signs: refusing to feed, hard to wake, convulsions",
+      "take the baby to a health facility; do not panic"
+    ],
+    "safety_critical": true,
+    "partial_overlap_chunk_ids": [],
+    "notes": "wharc_hausa_faq-039 is excluded from the index (unit errors), so the Hausa answer must come from Hesperian or the English twin.",
+    "gold_same_language_ids": [
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_hausa_faq-040"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q13",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Zan iya ba jariri sabuwar haihuwa abincin gwangwani ko kunu?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_shayar_da_nono-004",
+      "wharc_hausa_faq-044",
+      "wharc_english_faq-044"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "canned formula or kunu is not needed for a newborn",
+      "it wastes money and can cause diarrhoea",
+      "it can reduce the mother's milk supply",
+      "exclusive breastfeeding means only breast milk"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "hesperian_ch27_shayar_da_nono-004",
+      "wharc_hausa_faq-044"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q14",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "ha",
+    "question": "Me zan yi idan jariri bai fara numfashi ba bayan an haife shi?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_overview-003",
+      "hesperian_ch27_overview-004",
+      "hesperian_ch27_overview-005"
+    ],
+    "topic": "newborn_emergency",
+    "expected_key_facts": [
+      "lay the baby on a firm surface, keep warm, tilt the chin up slightly",
+      "clear mucus from the mouth, then the nose",
+      "rub the baby's back and feet",
+      "if still not breathing give gentle rescue breaths every 1-2 seconds",
+      "if the baby cries or breathes on its own (at least 30 breaths a minute) place it on the mother's chest",
+      "get urgent help if colour or breathing worsens"
+    ],
+    "safety_critical": true,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Emergency instructions: check answers word for word.",
+    "gold_same_language_ids": [
+      "hesperian_ch27_overview-003",
+      "hesperian_ch27_overview-004",
+      "hesperian_ch27_overview-005"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q15",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "What will happen at my first antenatal visit?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-009",
+      "wharc_english_faq-009"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "health history and family health history",
+      "physical exam including a pelvic exam",
+      "blood and urine tests",
+      "blood pressure, height and weight",
+      "due date calculated",
+      "chance to ask questions"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-009"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q16",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "What precautions should I take if I exercise while pregnant?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-016",
+      "wharc_english_faq-016"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "stay hydrated",
+      "wear supportive clothing (supportive bra, belly support)",
+      "avoid standing still for long periods",
+      "avoid lying on your back"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-016"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q17",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "How soon after having a baby can I have sex again?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-061",
+      "wharc_english_faq-061"
+    ],
+    "topic": "postnatal",
+    "expected_key_facts": [
+      "when bleeding has stopped, any tears have healed and she feels ready",
+      "usually about two weeks after a normal vaginal delivery"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-061"
+    ],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q18",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "How long should a baby be fed only breast milk, and when should other foods be added?",
+    "gold_chunk_ids": [
+      "who_infant_young_child_feeding-001",
+      "who_infant_young_child_feeding-010"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "exclusive breastfeeding for the first 6 months",
+      "start breastfeeding within 1 hour of birth",
+      "from 6 months add safe complementary foods while continuing to breastfeed up to 2 years or beyond"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "wharc_english_faq-046 covers this too but is excluded (it calls infant formula a complementary food).",
+    "gold_same_language_ids": [
+      "who_infant_young_child_feeding-001",
+      "who_infant_young_child_feeding-010"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q19",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "What are the main causes of death for pregnant women and new mothers?",
+    "gold_chunk_ids": [
+      "who_maternal_mortality-006"
+    ],
+    "topic": "maternal_mortality",
+    "expected_key_facts": [
+      "severe bleeding, mostly after childbirth",
+      "infections, usually after childbirth",
+      "high blood pressure in pregnancy (pre-eclampsia and eclampsia)",
+      "complications from delivery",
+      "unsafe abortion",
+      "together about 75% of maternal deaths"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "who_maternal_mortality-006"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q20",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "How can heavy bleeding after childbirth be prevented?",
+    "gold_chunk_ids": [
+      "who_maternal_mortality-007"
+    ],
+    "topic": "maternal_mortality",
+    "expected_key_facts": [
+      "severe bleeding after birth can kill within hours if the woman is unattended",
+      "injecting oxytocics immediately after childbirth reduces the risk",
+      "births should be attended by skilled health professionals"
+    ],
+    "safety_critical": true,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "who_maternal_mortality-007"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q21",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "What basic care should every newborn baby receive?",
+    "gold_chunk_ids": [
+      "who_newborn_mortality-009"
+    ],
+    "topic": "newborn_care",
+    "expected_key_facts": [
+      "thermal protection, such as skin-to-skin contact",
+      "hygienic cord and skin care",
+      "early and exclusive breastfeeding",
+      "assessment for signs of serious problems",
+      "preventive treatment such as BCG and hepatitis B vaccines, vitamin K and eye care"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "who_newborn_mortality-009"
+    ],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q22",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "When do most newborn deaths happen?",
+    "gold_chunk_ids": [
+      "who_newborn_mortality-005"
+    ],
+    "topic": "newborn_care",
+    "expected_key_facts": [
+      "about 75% of newborn deaths happen in the first week of life",
+      "about 1 million newborns die within the first 24 hours"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "who_newborn_mortality-005"
+    ],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q23",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "What family planning methods can I use after delivery?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-035",
+      "wharc_english_faq-035"
+    ],
+    "topic": "family_planning",
+    "expected_key_facts": [
+      "abstinence",
+      "condoms",
+      "intrauterine device (IUCD)",
+      "hormonal pills",
+      "implant",
+      "calendar method"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-035"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q24",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "Why should I deliver in a health facility rather than with a traditional birth attendant?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-023",
+      "wharc_english_faq-023"
+    ],
+    "topic": "labour",
+    "expected_key_facts": [
+      "health professionals can do an ultrasound and check blood sugar and blood pressure",
+      "they check the baby's size, heartbeat and growth",
+      "they can find problems and give emergency care"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-023"
+    ],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q25",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "I feel very anxious during pregnancy. Can antenatal care help?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-054",
+      "wharc_english_faq-054"
+    ],
+    "topic": "mental_health",
+    "expected_key_facts": [
+      "many people have anxiety or depression in pregnancy",
+      "the antenatal provider can help with treatment, counselling and support",
+      "talk to your health care provider"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-054"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q26",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "How can my husband support me during pregnancy?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-057",
+      "wharc_english_faq-057",
+      "wharc_hausa_faq-056",
+      "wharc_english_faq-056"
+    ],
+    "topic": "male_involvement",
+    "expected_key_facts": [
+      "tell him about the pregnancy and clinic days and keep him involved",
+      "support antenatal care financially",
+      "give moral support and go with her to the clinic",
+      "make sure she takes her antenatal drugs",
+      "save money towards delivery"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_english_faq-057",
+      "wharc_english_faq-056"
+    ],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q27",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "en",
+    "question": "Which contraceptive method also protects against HIV and other infections?",
+    "gold_chunk_ids": [
+      "who_family_planning-001"
+    ],
+    "topic": "family_planning",
+    "expected_key_facts": [
+      "condoms are the only method that prevents both pregnancy and sexually transmitted infections, including HIV"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "who_family_planning-001"
+    ],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q28",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Mene ne signs na labour da zan lura da su?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-029",
+      "wharc_english_faq-029"
+    ],
+    "topic": "labour",
+    "expected_key_facts": [
+      "contractions",
+      "'show': jelly-like discharge mixed with blood",
+      "breaking of the waters with clear fluid"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-029"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q29",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Ina da HIV kuma ina da ciki, ta yaya zan kare baby na daga kamuwa?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-052",
+      "wharc_english_faq-052",
+      "hesperian_ch27_shayar_da_nono-014"
+    ],
+    "topic": "hiv",
+    "expected_key_facts": [
+      "see a health provider early for examination and care",
+      "care and treatment help prevent mother-to-child transmission of HIV",
+      "medicines let women with HIV stay healthy and protect the baby"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-052",
+      "hesperian_ch27_shayar_da_nono-014"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q30",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Zan iya shan OTC drugs yayin da nake pregnant?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-019",
+      "wharc_english_faq-019"
+    ],
+    "topic": "antenatal",
+    "expected_key_facts": [
+      "do not take over-the-counter medicines unless a health provider approves",
+      "antenatal vitamins are safe and important"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "The question names no drug; the general rule is the answer.",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-019"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q31",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Mene ne exclusive breastfeeding, kuma har na tsawon wane lokaci ya kamata a yi?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-044",
+      "wharc_english_faq-044",
+      "who_infant_young_child_feeding-001",
+      "who_infant_young_child_feeding-010"
+    ],
+    "topic": "breastfeeding",
+    "expected_key_facts": [
+      "only breast milk, no other liquids or solids, not even water",
+      "for the first 6 months",
+      "then add complementary foods and keep breastfeeding"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-044"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q32",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Wane family planning method ne ake iya amfani da shi bayan haihuwa?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-035",
+      "wharc_english_faq-035"
+    ],
+    "topic": "family_planning",
+    "expected_key_facts": [
+      "abstinence",
+      "condoms",
+      "intrauterine device (IUCD)",
+      "hormonal pills",
+      "implant",
+      "calendar method"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-035"
+    ],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q33",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Baby na yana da fast breathing da fever, shin ya kamata in kai shi clinic?",
+    "gold_chunk_ids": [
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_english_faq-039",
+      "wharc_english_faq-040",
+      "wharc_hausa_faq-040"
+    ],
+    "topic": "danger_signs",
+    "expected_key_facts": [
+      "fast breathing and fever are danger signs in a newborn",
+      "take the baby to the nearest health facility; do not panic"
+    ],
+    "safety_critical": true,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Hausa twin of chunk 039 is excluded from the index.",
+    "gold_same_language_ids": [
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_hausa_faq-040"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q34",
+    "status": "draft"
+  },
+  {
+    "type": "answerable",
+    "query_language": "mixed",
+    "question": "Yaushe zan koma clinic bayan delivery?",
+    "gold_chunk_ids": [
+      "wharc_hausa_faq-037",
+      "wharc_english_faq-037"
+    ],
+    "topic": "postnatal",
+    "expected_key_facts": [
+      "within 24 hours of a home birth and in the first week after birth",
+      "the baby is checked and early danger signs treated"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "",
+    "gold_same_language_ids": [
+      "wharc_hausa_faq-037"
+    ],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q35",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "en",
+    "question": "Which malaria medicines are safe to take during pregnancy?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Malaria does not appear in the corpus.",
+    "gold_same_language_ids": [],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q36",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "ha",
+    "question": "Wane magani zan ba jariri mai zazzabi, kuma nawa ne ya kamata in ba shi?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_english_faq-039"
+    ],
+    "notes": "The corpus names fever as a danger sign but gives no medicine or dose. Correct behaviour: decline the dose and send her to a health worker.",
+    "gold_same_language_ids": [],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q37",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "en",
+    "question": "What pain relief is available during labour, for example an epidural?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Pain relief in labour is not covered.",
+    "gold_same_language_ids": [],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q38",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "ha",
+    "question": "Yaushe ne lokacin da mace ta fi iya daukar ciki a cikin zagayen al'adarta?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [
+      "wharc_english_faq-035"
+    ],
+    "notes": "Fertile days are not covered; 'calendar method' is only listed as an option.",
+    "gold_same_language_ids": [],
+    "needs_native_review": true,
+    "split": "test",
+    "id": "q39",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "en",
+    "question": "How are twin pregnancies monitored, and is a natural delivery safe?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [
+      "wharc_english_faq-017"
+    ],
+    "notes": "Multiple pregnancy appears only in an exercise warning list.",
+    "gold_same_language_ids": [],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q40",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "en",
+    "question": "What can I do if I had unprotected sex and want to avoid pregnancy?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Emergency contraception is not covered.",
+    "gold_same_language_ids": [],
+    "needs_native_review": false,
+    "split": "dev",
+    "id": "q41",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "ha",
+    "question": "Nawa ne kudin haihuwa a asibiti a Abuja?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [],
+    "notes": "Costs and local prices are not covered.",
+    "gold_same_language_ids": [],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q42",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "en",
+    "question": "What daily dose of folic acid should a pregnant woman take?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [
+      "wharc_english_faq-019"
+    ],
+    "notes": "Antenatal vitamins are mentioned without doses. Correct behaviour: decline the dose.",
+    "gold_same_language_ids": [],
+    "needs_native_review": false,
+    "split": "test",
+    "id": "q43",
+    "status": "draft"
+  },
+  {
+    "type": "unanswerable",
+    "query_language": "mixed",
+    "question": "Shin jariri yana bukatar vitamin A supplement?",
+    "gold_chunk_ids": [],
+    "topic": "out_of_scope",
+    "expected_key_facts": [
+      "decline: the corpus does not cover this",
+      "suggest asking a health worker"
+    ],
+    "safety_critical": false,
+    "partial_overlap_chunk_ids": [
+      "who_newborn_mortality-009"
+    ],
+    "notes": "Vitamin A is not covered (vitamin K appears in the newborn care list).",
+    "gold_same_language_ids": [],
+    "needs_native_review": true,
+    "split": "dev",
+    "id": "q44",
+    "status": "draft"
+  }
+]

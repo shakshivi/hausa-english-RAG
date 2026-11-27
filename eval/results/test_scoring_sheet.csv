@@ -1,0 +1,361 @@
+﻿question_id,query_language,type,question,expected_key_facts,top1_score,passages,answer,auto_abstained,abstain_reason,auto_english_share,faithfulness (0-2),language_quality (1-5),key_facts_covered,notes
+q01,ha,answerable,Mene ne alamomin farko na samun ciki?,"a missed period is one of the earliest signs | other signs: tiredness, frequent urination, nausea, tender or swollen breasts, food cravings or aversions | signs vary between women | a pregnancy test is recommended to confirm",0.7109,"[1] (wharc_hausa_faq | ha) Yaya zan gane ina da ciki
+Alamomi da yanayin samun ciki ya banbanta daga mace – zuwa mace, daya daga cikin alamomina samun ciki shine ;rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wassu alamomi zasu baiyana.
+Alamomin sun hada da gajiya, yawan fitsari, tashin zuciya, girman nono, da kuma yawna kwadayi mafita, shine ayi gwajin ciki.
+[2] (wharc_hausa_faq | ha) Miya kamata mijina ya sani lokacin goyon ciki?
+Da farko ki gaya masa da zaran kin fara ganin alamomin samun ciki, ki gaya masa bayani akan awu kuma ki sashi gami da bashi bayanai akan goyon ciki.
+[3] (wharc_hausa_faq | ha) Wassu matsaloline suke dauke da kwanciyan ciki?
+Kwanciyan ciki kafin samun sa da kuma bayan samun sa yana faruwa. Ko da yake in ciki ya kwanta kafin samun yaro ana kiran yanayin na farko (previa) za’a iya ganewa ta hanyan daukan hoton cikin kuma zai iya samar da zuban ciki daga karshen lokacin goyon ciki, likita zai maki bayani akan yanda zakiyi idan haka ya faru.","Alamomin farko na samun ciki sun hada da rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wasu alamomi zasu baiyana. [1]",False,,0.0,,,,
+q02,ha,answerable,A ina ya kamata in yi rajista don kulawar masu juna biyu?,go to the nearest health facility or primary health centre | register for antenatal care,0.5865,"[1] (wharc_hausa_faq | ha) A ina zan samu tazarar haihuwa?
+Kije asibi mai kyau mafi kusa dake.
+[2] (wharc_hausa_faq | ha) Ina ya kamata naje in ina da ciki?
+Ki tafi asibiti ko shakatafi mafi kusa dake dan shigar da sanan ki cikin rigistar masu juna biyu dan kulawa.
+[3] (wharc_english_faq | en) Where do I get family planning?
+Go to a recognizsed health facility nearest to you.",NOT_COVERED,True,similarity_gate (0.5865 < 0.6),0.0,,,,
+q04,ha,answerable,Zan iya shan duk wani maganin da na saya a kantin magani yayin da nake da ciki?,antenatal vitamins are safe and important | consult a health provider before taking any drug or supplement | generally avoid over-the-counter medicines unless a provider approves,0.6532,"[1] (wharc_hausa_faq | ha) Wani irin magani yakamata ina sha?
+Maganin da ake bayarwa lokacin awu sune ya kamata ki sha lokacin goyon ciki. Amma ya kamata ki tambayi shawar likitan ki kafin shan kowani irin magani.
+Bai kama ki sha kowani irin maganin ba in kina da ciki sai kin samu izini daga likita.
+[2] (wharc_hausa_faq | ha) Mi znayi tsammani alokacin goyon ciki?
+Ako da yaushe renon ciki yanayine na chanje- chanje lafiya dayawan mata duk da haka wasu cuttattuka zasu bullo a lokacin goyon ciki.
+Zuwa awu zai taimaka wajen gano damuwa da kuma magan ceta kafin ta zama babba.
+Wannan sun hada;
+Hawan jinni
+Ciwon suga
+Yawan amai
+Karanci jinni
+Rashin zagawan jinni
+Ciwon koda
+Ciwon kunkumi
+Kaikayi da ciwon jiki
+Kyama
+[3] (wharc_english_faq | en) What drug should I take?
+Antenatal vitamins are safe and important to take when you’re pregnant. However, you must consult your healthcare provider before taking any drug and supplements. Generally, you should not take any over the counter (OTC) medication while pregnant unless approved by a healthcare provider.","A'a, NOT_COVERED",True,model_not_covered,0.0,,,,
+q06,ha,answerable,Mene ne alamomin nakuda?,contractions | 'show': jelly-like discharge mixed with blood | breaking of the waters with clear fluid,0.5122,"[1] (wharc_hausa_faq | ha) Mi zanyi tsammani lokacin nakuda?
+Alamomin nakuda sun bambamta daga mace mai ciki zuwa mace mai ciki. Wadannan sune alamomin nakuda:-
+Budewan mara.
+Fitan ruwa mai hade da jini mai yauki daga mara
+Fitan ruwa marar yauki daga mara.
+Fitan ruwa mai yauki ba tare da jinni ba
+[2] (wharc_hausa_faq | ha) Mi yasa zan chanza nau’in abinci na in i nada ciki?
+Abincin da yake dauke da sinadarai abinci duka yana samar sinadaren, da ake nemana wajen tafiyan girma da kuma rayuwan sashin jikin da kuma naman jikin halittan dake cikin ciki ta hanyan kare shi daga cutar kwakwalwa da kuma ‘kashin baya lokacin haihuwa.
+[3] (hesperian_ch27_nan_da_saoi_kanan | ha) Wadansu nakasosin haihuwar suna da matukar illar da zasu haifar da mutuwar jariri. Wannan wani lokaci ne na baƙinciki ga 'yan uwa dakuma al'umma. A matsayinki na ma'aikaciyar lafiya, zaki iya taimakon dangin sa wajan tattaunawa akan abinda ya same su na baƙin ciki saboda rashi.",NOT_COVERED,True,similarity_gate (0.5122 < 0.6),0.0,,,,
+q09,ha,answerable,Me ake nufi da shayar da jariri da nono kadai?,"the baby receives only breast milk | no other liquids or solid food, not even water | exceptions: oral rehydration solution, vitamin or mineral drops, medicines",0.6809,"[1] (wharc_hausa_faq | ha) Me ake nufi da shayarwa da mama (nono) kadai ga jariri?
+Shyarawa da Mama (Nono) kawai yana nufin uwa ta shayar da jariri da nono kawai. Duk wani ruwa ko abinci kar a bayar ko ruwa ma ba’a so. Amma maganin yara na ruwa za’a iya bama jariri.
+[2] (hesperian_ch27_shayar_da_nono | ha) Saboda takura daga waɗansu, dakuma kokwanto, masu jego suna bawa jarirai sabuwar haihuwa abincin yara na gwangwani ko kunu ko kuma wani nau'in na abinci. Irin wannan nau'in na abinci ɓata kuɗi ne kawai, kuma zai iya haifar da gudawa ga jariri. Gudawa tana sa jariri ya rage nauyi ya kuma yi rauni. Kuma amfani da irin wannan nau'in na abinci yanasa samar da nonon mahaifiyar ya ragu. Wannan zai sa ta daɗa tabbatar da cewa bazata iya shayar da jaririn da nono ba kaɗai. Idan ke ma'aikaciyar lafiyace zaki iya hana yaɗuwar wannan matsalar ta hanyar nunawa masu shayarwa zasu iya shayar da jariransu. Ki taimaka musu wajan sanin yadda ake riƙe jariri, amma ki ƙyale mahaifiyar ta koyi shayarwa da kanta ita kaɗai. Ki tausasa wajan magana kuma kiyi haƙuri.
+[3] (hesperian_ch27_shayar_da_nono | ha) Dole ne a bawa jariri wani nonon idan mahaifiyarsa ta mutu, ko kuma basa tare, ko kuma bata samar da isashen nono da gaske, wanda ba kasafai yake faruwa ba. Za'a iya sa wata matar ta shayar da jaririn nono. Kuma tana (mai shayarwar) da bukatar ayi mata gwajin cutar ƙanjamau, saboda kariya, domin jaririn zai iya kamuwa da cutar ƙanjamau ta hanyar shan nono. Wani zaɓin kuma shi ne a bawa jaririn madarar dabbobi.
+Kaso 2 na madarar saniya ko ta akuya da
+Kaso 1 na ruwa
+Ƙara babban cukali 1 na suga
+OR
+1 part sheep milk
+1 part water
+1 large spoonful of sugar
+KO
+Kaso 1 na madarar tinkiya
+Kaso 1 na ruwa
+Cikin babban cokali 1 na suga
+Ki ɗan tafasa haɗin domin kashe ƙwayoyin cuta. Sanan ki bari ya huce sai kibawa jaririn da kofi ko cokali",Shayar da jariri da nono kawai yana nufin uwa ta shayar da jariri da nono kawai. Duk wani ruwa ko abinci kar a bayar ko ruwa ma ba’a so. Amma maganin yara na ruwa za’a iya bama jariri. [1],False,,0.0,,,,
+q11,ha,answerable,Yaya zan kula da cibiyar jariri bayan an yanke ta?,"leave the cord stump uncovered and do not bind it tightly | avoid touching it, and wash hands with soap and water first if you must | if it is dirty, wash with soap and clean water and dry with a clean cloth | if it is covered, use a clean cloth, loosely, and change it regularly",0.6861,"[1] (hesperian_ch27_matsalolin_lafiya | ha) Bayan an yanke cibiya, sai abar saura. Kada a (rika) rufeta. Kada a rufe ta da kaya ko kunzugu. Kada a rika taba ta, kuma idan ya zama dole a taba to a wanke hannaye da sabulu da ruwa (kafin a taba). Idan cibiyar ko cikin yayi datti, ko kuma busashshen jinni ya makalkale a jiki, sai a wanke da sabulu a kuma goge da kyalle mai tsafta.
+Idan mahaifiya zata rufe cibiyar da majanye ko kyalle to a tabbatar mai tsafta ne kuma kada a daure da kyau, kuma a rika canjawa duk bayan lokaci-lokaci a kowacce rana.
+Idan aka guji cibiyar jariri to cuta ma zata guje ta..
+Cibiyar zata bushe ta faɗi a cikin sati.
+Idan kewayen cibiyar yayi ja ko zafi ko yana wari ko yana fitar da ruwa, to wataƙila ta kamu da cuta. Sai a wanke sosai kuma a bawa jaririn
+amoxicillin
+.
+[2] (wharc_hausa_faq | ha) Ina da cutar kanjamau, tayaya zan kiyaye cikin da nake dashi.?
+Kije asibiti da wuri dan dubanwa kuma kulada daukan cutar daga uwa zuwa ga jariri.
+[3] (wharc_hausa_faq | ha) Ta yaya zan kula da jariri?
+Ki saka sunan ki a jerin masu rainon yaro a bayan haihuwa a asibiti mafi kusa dake, kuma kina zuwa tattaunawa kuma ki kula da duk shawarwarin da aka baki a lokacin tattaunawar.","Bayan an yanke cibiyar, a rufe ta da kyau, a wanke da sabulu da ruwa idan ya zama dole, kuma a goge da kyalle mai tsafta. Idan cibiyar ko cikin yayi datti, a wanke da sabulu a goge da kyalle mai tsafta. Cibiyar zata bushe ta faɗi a cikin sati. Idan kewayen cibiyar yayi ja ko zafi ko yana wari ko yana fitar da ruwa, to wataƙila ta kamu da cuta. Sai a wanke sosai kuma a bawa jaririn amoxicillin. [1]",False,,0.0,,,,
+q12,ha,answerable,"Ina da kanjamau, zan iya shayar da jaririna da nono?","medicines let women with HIV stay healthy and prevent passing HIV to the baby | all pregnant women should be tested for HIV | treatment during pregnancy and breastfeeding | on lifelong ART, exclusive breastfeeding for 6 months and continuing to at least 12 months carries very little risk",0.712,"[1] (hesperian_ch27_shayar_da_nono | ha) Dole ne a bawa jariri wani nonon idan mahaifiyarsa ta mutu, ko kuma basa tare, ko kuma bata samar da isashen nono da gaske, wanda ba kasafai yake faruwa ba. Za'a iya sa wata matar ta shayar da jaririn nono. Kuma tana (mai shayarwar) da bukatar ayi mata gwajin cutar ƙanjamau, saboda kariya, domin jaririn zai iya kamuwa da cutar ƙanjamau ta hanyar shan nono. Wani zaɓin kuma shi ne a bawa jaririn madarar dabbobi.
+Kaso 2 na madarar saniya ko ta akuya da
+Kaso 1 na ruwa
+Ƙara babban cukali 1 na suga
+OR
+1 part sheep milk
+1 part water
+1 large spoonful of sugar
+KO
+Kaso 1 na madarar tinkiya
+Kaso 1 na ruwa
+Cikin babban cokali 1 na suga
+Ki ɗan tafasa haɗin domin kashe ƙwayoyin cuta. Sanan ki bari ya huce sai kibawa jaririn da kofi ko cokali
+[2] (hesperian_ch27_shayar_da_nono | ha) Saboda takura daga waɗansu, dakuma kokwanto, masu jego suna bawa jarirai sabuwar haihuwa abincin yara na gwangwani ko kunu ko kuma wani nau'in na abinci. Irin wannan nau'in na abinci ɓata kuɗi ne kawai, kuma zai iya haifar da gudawa ga jariri. Gudawa tana sa jariri ya rage nauyi ya kuma yi rauni. Kuma amfani da irin wannan nau'in na abinci yanasa samar da nonon mahaifiyar ya ragu. Wannan zai sa ta daɗa tabbatar da cewa bazata iya shayar da jaririn da nono ba kaɗai. Idan ke ma'aikaciyar lafiyace zaki iya hana yaɗuwar wannan matsalar ta hanyar nunawa masu shayarwa zasu iya shayar da jariransu. Ki taimaka musu wajan sanin yadda ake riƙe jariri, amma ki ƙyale mahaifiyar ta koyi shayarwa da kanta ita kaɗai. Ki tausasa wajan magana kuma kiyi haƙuri.
+[3] (hesperian_ch27_shayar_da_nono | ha) Hutu dakuma shan abu mai ruwa-ruwa.
+Ki riƙa shayarwa aƙalla duk sa'a 2.
+Shayarwa da maman daya kamu da cuta bashi da illa ga jariri kuma ita ce hanya mafi kyau wajan fitar da cutar.
+Rinƙa dannawa a hankali domin tausasa wurin da yayi tauri
+Ki tabbatar kin yi zaman bada nono daya dace. Wato gabaɗaya jikin jaririn yazama yana kallo mahaifiyar. Bakin jaririn kuma a buɗe yake sosai, kuma kan nonon ya shiga bakin jaririn sosai.
+Ki shayar da jaririn da nonon dake cewon, har sai ya ƙarar dashi.
+Dannawa da ƙyallen da aka jiƙa da ruwan ɗumi zai taimaka, ko kuma wanka da ruwan zafi. A ɗumama nonon tsahon minti 15 ko 20, aƙalla sau huɗu a rana. Ko kuma a saka ƙyalle mai sanyi ko ganyen kabeji akan nonon domin rage kumburin.
+Idan da akwai zazzaɓi, a bada mg 250 na
+erythromycin
+sau 4 a rana.",NOT_COVERED,True,model_not_covered,0.0,,,,
+q14,ha,answerable,Zan iya ba jariri sabuwar haihuwa abincin gwangwani ko kunu?,canned formula or kunu is not needed for a newborn | it wastes money and can cause diarrhoea | it can reduce the mother's milk supply | exclusive breastfeeding means only breast milk,0.7134,"[1] (hesperian_ch27_shayar_da_nono | ha) Saboda takura daga waɗansu, dakuma kokwanto, masu jego suna bawa jarirai sabuwar haihuwa abincin yara na gwangwani ko kunu ko kuma wani nau'in na abinci. Irin wannan nau'in na abinci ɓata kuɗi ne kawai, kuma zai iya haifar da gudawa ga jariri. Gudawa tana sa jariri ya rage nauyi ya kuma yi rauni. Kuma amfani da irin wannan nau'in na abinci yanasa samar da nonon mahaifiyar ya ragu. Wannan zai sa ta daɗa tabbatar da cewa bazata iya shayar da jaririn da nono ba kaɗai. Idan ke ma'aikaciyar lafiyace zaki iya hana yaɗuwar wannan matsalar ta hanyar nunawa masu shayarwa zasu iya shayar da jariransu. Ki taimaka musu wajan sanin yadda ake riƙe jariri, amma ki ƙyale mahaifiyar ta koyi shayarwa da kanta ita kaɗai. Ki tausasa wajan magana kuma kiyi haƙuri.
+[2] (hesperian_ch27_overview | ha) Jarirai sukan fara bacci a cikin sa'a ɗaya da haihuwar su. Saboda haka, sai a bawa jariri mama kafin ya fara bacci. Idan kuma bai sha ba nan take, sai ayi ƙoƙarin tatso 'yan ɗigo kaɗan na nonon uwar na farko a sa masa a leɓen sa ko ya buƙaci ya sha. Ko kuma a ɗan gogi kumatunsa da kan nonon barbar tasa. Babu abinda yake tabbatar da lafiyar jariri kamar shan mama. Domin ƙarin bayani akan shayarda mama dakuma muhimmancin bada nonon farko wanda ake kira da 'COLOSTRUM' (da Turanci)
+danna nan
+.
+[3] (hesperian_ch27_matsalolin_lafiya | ha) Idan jaririn yana da matsala a fuska, baya iya shan nono ko kuma ya sandare, musamman ma idan kamar akwai cuta a kewayen cibiyar, to watakila ya kamu da tetanus. To wannan harkace ta gaggawa. Duba
+Taimakon Farko (ana kan aikinsa)
+.",NOT_COVERED,True,model_not_covered,0.0,,,,
+q15,ha,answerable,Me zan yi idan jariri bai fara numfashi ba bayan an haife shi?,"lay the baby on a firm surface, keep warm, tilt the chin up slightly | clear mucus from the mouth, then the nose | rub the baby's back and feet | if still not breathing give gentle rescue breaths every 1-2 seconds | if the baby cries or breathes on its own (at least 30 breaths a minute) place it on the mother's chest | get urgent help if colour or breathing worsens",0.7047,"[1] (hesperian_ch27_overview | ha) To kada ki dake shi (maimakon haka, bi waɗannan matakan kamar haka:
+Cire majinar da take cikin bakin jaririn
+, ta hanyar share ta a hankali da yatsan ki wanda kika nannaɗe shi da ɗan ƙyalle mai tsafta. Ko kuma kiyi amfani da sirinjin (allura), ko kuma abin zuƙowa domin cire majina daga bakin (jaririn), sannan kuma hancin sa.
+Riƙa shafa bayan jaririn a hankali
+: Yi amfani da tawul mai tsafta domin ɗumama dakuma busarda shi (jaririn), a lokaci guda kuma ki riƙa shafa ƙarƙashin ƙafarsa. Wannan zai taimaka wajan saka shi (jaririn) yaja ƙaƙƙarfan numfashi.
+To idan jaririn har yanzu bayyi numfashi ba, ko kuma ya daina numfashi, to anan dole ayi masa Busar Numfashin Ceto.
+[2] (hesperian_ch27_overview | ha) Idan ki ka ga kamar iska bata shiga ko kuma ta daina shiga. Sai ki sake ɗaga haɓar jaririn sama ki tabbatar tana miƙe kuma maƙogwaron a buɗe yake. Sannan ki sake gwadawa (kamar da).
+Idan jaririn ya fara kuka, ko kuma yana numfashi a ƙalla sau 30 a minti ɗaya, shi-da-kansa, to yanzu komai yayi dai-dai. Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi. Zai kuma wartsake. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? Shin yana numfashi a sauƙaƙe? Idan launin jikinsa ko bakinsa ya canza ko yana numfashi da ƙyar. To ki nemi taimako (da gaggawa).
+Idan bayan minti 20 da yin busar numfashin ceton, jaririn bai fara numfashi da kansa ba, to wataƙila ya mutu. To a irin wannan lokacin na firgici sai ki kasance tare da wannan iyali, domin suna da buƙatarki.
+[3] (hesperian_ch27_overview | ha) Jarirai sukan fara bacci a cikin sa'a ɗaya da haihuwar su. Saboda haka, sai a bawa jariri mama kafin ya fara bacci. Idan kuma bai sha ba nan take, sai ayi ƙoƙarin tatso 'yan ɗigo kaɗan na nonon uwar na farko a sa masa a leɓen sa ko ya buƙaci ya sha. Ko kuma a ɗan gogi kumatunsa da kan nonon barbar tasa. Babu abinda yake tabbatar da lafiyar jariri kamar shan mama. Domin ƙarin bayani akan shayarda mama dakuma muhimmancin bada nonon farko wanda ake kira da 'COLOSTRUM' (da Turanci)
+danna nan
+.","Idan jaririn bai fara numfashi ba bayan an haife shi, bi waɗannan matakan: [1] Cire majinar da ke cikin bakin jaririn, ko kuma kiyi amfani da sirinjin (allura), ko kuma abin zuƙowa domin cire majina daga bakin (jaririn), sannan kuma hancin sa. [1] Sa'an nan, riƙa shafa bayan jaririn a hankali. [1] Idan jaririn bai fara numfashi ba, ko kuma ya daina numfashi, to anan dole ayi masa Busar Numfashin Ceto. [2] Idan jaririn ya fara kuka, ko kuma yana numfashi a ƙalla sau 30 a minti ɗaya, shi-da-kansa, to yanzu komai yayi dai-dai. [2] Daga nan sai ki sakashi a ƙirjin mahaifiyarsa domin yasha ɗumi. [2] Zai kuma wartsake. Amma ki lura daga nan zuwa 'yan sa'o'i, shin jaririn yana nan a launi mai kyau? [2] Shin yana numfashi a sau�",False,,0.0,,,,
+q16,en,answerable,What will happen at my first antenatal visit?,"health history and family health history | physical exam including a pelvic exam | blood and urine tests | blood pressure, height and weight | due date calculated | chance to ask questions",0.7523,"[1] (wharc_english_faq | en) What happens during antenatal visits?
+During the first antenatal visit, you can expect your doctor to:
+Ask about your health history including diseases, operations, or previous pregnancies
+Ask about your family’s health history
+Do a complete physical exam, including a pelvic exam.
+Take your blood and urine for lab tests
+Check your blood pressure, height, and weight
+Calculate your due date
+Answer your questions
+At the first visit, you should ask questions and discuss any issues related to your pregnancy. Find out all you can about how to stay healthy.
+Later antenatal visits will probably be shorter. Your doctor will check on your health and make sure the baby is growing as expected. Most antenatal visits will include:
+Checking your blood pressure
+Measuring your weight gain
+Measuring your abdomen to check your baby’s growth.
+Checking the baby’s heart rate
+While you’re pregnant, you also will have some routine tests. Some tests are suggested for all women, such as blood test to check for 
+[2] (wharc_english_faq | en) What information should I take along when going for my first antenatal visit?
+Your first visit is to enable you book in the antenatal clinic. It provides your midwife with valuable background information about you, and the midwife will book you in for maternity care provided by your health centre or hospital. If you decide later in pregnancy that you want to give birth at a different hospital , you can discuss with your health provider.
+[3] (wharc_english_faq | en) When can I go for antenatal care?
+It is good to see a doctor, nurse or midwife as soon as you think you’re pregnant. It’s best to start your antenatal care in the first few months of pregnancy; the earlier the better.","At your first antenatal visit, you can expect your doctor to ask about your health history, family health history, and perform a complete physical exam, including a pelvic exam. They will also take your blood and urine for lab tests, check your blood pressure, height, and weight, and calculate your due date. Your doctor will answer your questions and discuss any issues related to your pregnancy. [1]",False,,0.288,,,,
+q17,en,answerable,What precautions should I take if I exercise while pregnant?,"stay hydrated | wear supportive clothing (supportive bra, belly support) | avoid standing still for long periods | avoid lying on your back",0.8187,"[1] (wharc_english_faq | en) What precautions should I take when exercising during pregnancy?
+There are a few precautions that pregnant women should keep in mind during exercise:
+Stay hydrated (drink plenty of water)
+Wear supportive clothing, such as a supportive bra and a belly support may reduce discomfort
+Avoid standing still as being motionless for extended periods can cause blood to pool in your legs and feet.
+Avoid lying on your back, as the womb presses on the large vein that returns blood to your heart. This may tend to reduce the nutrition that goes to your baby.
+[2] (wharc_english_faq | en) Are there any specific situations that might arise during pregnancy during which you should not workout at all?
+Yes, you should absolutely NOT exercise during pregnancy if you experience or have been diagnosed with any of the following:
+Significant heart disease
+Restrictive lung disease
+Incompetent cervix
+Multiple gestation at risk for premature labour
+Persistent second or third trimester bleeding
+Premature labour during the current pregnancy
+Ruptured membranes
+If you experience or have been diagnosed with the following conditions, you should get clearance from your doctor before attempting to exercise:
+Severe anaemia
+irregular hearth beats
+Chronic bronchitis
+Poorly controlled type 1 diabetes
+Extreme obesity
+Extreme underweight (BMI<12)
+History of extremely sedentary lifestyle
+Intrauterine growth restriction in current pregnancy
+Poorly controlled hypertension
+Orthopaedic limitations
+Heavy smoker
+Swelling, pain, and redness in the calf of one leg
+Preterm labour, persistent contractions 
+[3] (wharc_english_faq | en) How do I stay fit during pregnancy?
+It is important to stay fit during pregnancy by doing the following:
+Eating a balanced diet
+Exercising
+It’s important to discuss exercise with your doctor or any other member of your health care team before starting any new exercise program. In most cases exercise is safe during pregnancy. You will usually find it is even recommended. Typically, if you were physically active before becoming pregnant, it is likely safe to remain active during pregnancy. More than likely, your healthcare provider will tell you to remain active, as long as it is comfortable and there are no other health conditions suggesting otherwise.","To exercise safely during pregnancy, take the following precautions:
+1. Stay hydrated by drinking plenty of water [1].
+2. Wear supportive clothing, such as a supportive bra and a belly support [1].
+3. Avoid standing still for extended periods to prevent blood pooling in your legs and feet [1].
+4. Avoid lying on your back to reduce pressure on the large vein returning blood to your heart [1].
+5. Consult your doctor before exercising if you have specific health conditions or concerns [2, 3].
+6. Maintain a balanced diet and discuss exercise with your healthcare team [3].
+
+Remember to prioritize your health and comfort during pregnancy.",False,,0.237,,,,
+q19,en,answerable,"How long should a baby be fed only breast milk, and when should other foods be added?",exclusive breastfeeding for the first 6 months | start breastfeeding within 1 hour of birth | from 6 months add safe complementary foods while continuing to breastfeed up to 2 years or beyond,0.6982,"[1] (who_infant_young_child_feeding | en) Around the age of 6 months, an infant’s need for energy and nutrients starts to exceed what is provided by breast milk, and additional (complementary) foods are necessary to meet those needs. If complementary foods are not introduced around the age of 6 months, or if they are given before this age, growth may falter. Guiding principles for appropriate complementary feeding are:
+continue frequent breastfeeding up to 2 years of age or beyond;
+practise responsive feeding : recognizing and responding to signs of hunger and fullness;
+practise good hygiene and proper food handling;
+start at 6 months with small amounts of food and increase gradually as the child gets older;
+gradually increase food consistency and variety;
+[2] (who_infant_young_child_feeding | en) Early, exclusive and continued breastfeeding protect infants and children from infectious diseases. Infants who are mixed fed (partially breastfed) or not breastfed are much more likely to die from diarrhoea, pneumonia and other infectious diseases. While the effect is greater in low- and middle- income countries, infants in high-income countries who are not breastfed are also more likely to die in childhood (9).
+Breast milk is also an important source of energy and nutrients for children aged 6–23 months . It can provide half or more of a child’s energy needs between the ages of 6 and 12 months, and one third of energy needs between 12 and 24 months. Breast milk is also a critical source of energy and nutrients during illness, and it reduces mortality among children who are malnourished .
+[3] (wharc_english_faq | en) What is exclusive breastfeeding?
+Exclusive breastfeeding means that a mother feeds her newborn with only breast milk. No other liquids or solid are given, not even water. But, oral rehydration solution, drops/syrups of vitamins, minerals or medicines can be given to the newborn.","Exclusive breastfeeding should last for the first six months of a baby's life. After that, around the age of 6 months, an infant's need for energy and nutrients starts to exceed what is provided by breast milk, and additional (complementary) foods are necessary to meet those needs. [1] [3]",False,,0.261,,,,
+q20,en,answerable,What are the main causes of death for pregnant women and new mothers?,"severe bleeding, mostly after childbirth | infections, usually after childbirth | high blood pressure in pregnancy (pre-eclampsia and eclampsia) | complications from delivery | unsafe abortion | together about 75% of maternal deaths",0.6777,"[1] (who_newborn_mortality | en) Most neonatal deaths (75%) occur during the first week of life, and about 1 million newborns die within the first 24 hours. Among neonates, the leading causes of death include premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies, which collectively account for almost 4 in every 10 deaths in children under 5 years of age. It is worth noting that although the rates for the leading causes of neonatal deaths have declined globally since 2000, they accounted for the same proportion of under-5 deaths – 4 in 10 – in 2000 and 2022. Access to and availability of quality health care continues to be a matter of life or death for mothers and newborns globally.
+[2] (who_maternal_mortality | en) Women die as a result of complications during and following pregnancy and childbirth. Most of these complications develop during pregnancy and most are preventable or treatable. Other complications may exist before pregnancy but are worsened during pregnancy, especially if not managed as part of the woman’s care. The major complications that account for around 75% of all maternal deaths are (1) :
+severe bleeding (mostly bleeding after childbirth)
+infections (usually after childbirth)
+high blood pressure during pregnancy (pre-eclampsia and eclampsia)
+complications from delivery
+unsafe abortion.
+[3] (who_newborn_mortality | en) Premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies remain the leading causes of neonatal deaths.
+Children who die within the first 28 days of birth suffer from conditions and diseases associated with lack of quality care at birth or skilled care and treatment immediately after birth and in the first days of life.
+Women who receive midwife-led continuity of care (MLCC) provided by professional midwives, educated and regulated to internationals standards, are 16% less likely to lose their babies and 24% less likely to experience a pre-term birth.","The main causes of death for pregnant women and new mothers are severe bleeding (mostly bleeding after childbirth), infections (usually after childbirth), high blood pressure during pregnancy (pre-eclampsia and eclampsia), complications from delivery, and unsafe abortion. [2]",False,,0.189,,,,
+q21,en,answerable,How can heavy bleeding after childbirth be prevented?,severe bleeding after birth can kill within hours if the woman is unattended | injecting oxytocics immediately after childbirth reduces the risk | births should be attended by skilled health professionals,0.6382,"[1] (who_maternal_mortality | en) Infection after childbirth can be eliminated if good hygiene is practised and if early signs of infection are recognized and treated in a timely manner.
+Pre-eclampsia should be detected and appropriately managed before the onset of convulsions (eclampsia) and other life-threatening complications. Administering drugs such as magnesium sulfate for pre-eclampsia can lower a woman’s risk of developing eclampsia.
+[2] (who_maternal_mortality | en) To avoid maternal deaths, it is vital to prevent unintended pregnancies. All women, including adolescents, need access to contraception, safe abortion services to the full extent of the law, and quality post-abortion care.
+Most maternal deaths are preventable, as the health-care solutions to prevent or manage complications are well known. All women need access to high quality care in pregnancy, and during and after childbirth. Maternal health and newborn health are closely linked. It is particularly important that all births are attended by skilled health professionals, as timely management and treatment can make the difference between life and death for the women as well as for the newborns.
+Severe bleeding after birth can kill a healthy woman within hours if she is unattended. Injecting oxytocics immediately after childbirth effectively reduces the risk of bleeding.
+[3] (who_newborn_mortality | en) The vast majority of newborn deaths take place in low and middle-income countries. Plans to improve newborn survival should be built on a strong foundation of essential newborn care and align with the Every Newborn Action Plan (ENAP) and Ending Preventable Maternal Mortality (EPMM) targets on antenatal care, postnatal care, skilled health personnel and emergency obstetric and newborn care. Increasing financing and allocating resources towards two very high-impact but high-cost interventions – care for small and sick newborns and emergency obstetric care – are critical, as these measures provide quadruple returns on investment by reducing maternal deaths, stillbirths, newborn deaths and both maternal and newborn morbidity. In settings with well-functioning midwife programmes, the provision of midwife-led continuity of care (MLCC) can reduce preterm births by up to 24%.",Heavy bleeding after childbirth can be prevented by administering injectable oxytocins immediately after childbirth. This effectively reduces the risk of bleeding. [3],False,,0.238,,,,
+q24,en,answerable,What family planning methods can I use after delivery?,abstinence | condoms | intrauterine device (IUCD) | hormonal pills | implant | calendar method,0.7029,"[1] (wharc_english_faq | en) What are the available family planning options before and after delivery?
+Abstinence, condoms, intrauterine contraceptive deuce (IUCD), hormonal pills and implant, calendar method.
+[2] (wharc_english_faq | en) How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.
+[3] (who_family_planning | en) Family planning allows people to attain their desired number of children and determine the spacing of pregnancies. It is achieved through use of contraceptive methods and the treatment of infertility(2). Access to family planning supports people’s right to make informed choices about their sexual and reproductive health. It plays a vital role in achieving broader development goals by promoting health, advancing gender equality, and supporting education and economic opportunity, contributions that align directly with SDG 3.7, which calls for universal access to sexual and reproductive health care, including family planning.","After delivery, available family planning options include abstinence, condoms, intrauterine contraceptive device (IUCD), hormonal pills and implant, and the calendar method. [1] [3]",False,,0.143,,,,
+q26,en,answerable,I feel very anxious during pregnancy. Can antenatal care help?,"many people have anxiety or depression in pregnancy | the antenatal provider can help with treatment, counselling and support | talk to your health care provider",0.7719,"[1] (wharc_english_faq | en) I struggle with depression or anxiety, how can antenatal care help?
+You do not have to be alone with this. Depression, anxiety or any mental illness can be really rough. Many people struggle with psychological symptoms during pregnancy.
+Your antenatal care provider can help you get treatment, counselling and support for any mental health issue. Please talk to your health care provider about this.
+[2] (wharc_english_faq | en) What should I expect during pregnancy?
+Generally, pregnancy is a normal healthy process for the majority of women. However, some common health problems may occur during pregnancy. Antenatal care can help spot and treat these and other problems before they turn into serious complications. These include:
+High blood pressure
+Diabetes
+Infections
+Excessive vomiting
+Anaemia
+Poor blood circulation
+Varicose veins
+Kidney problems
+Abdominal pain
+Constipation
+Aches and pains
+[3] (wharc_english_faq | en) When can I go for antenatal care?
+It is good to see a doctor, nurse or midwife as soon as you think you’re pregnant. It’s best to start your antenatal care in the first few months of pregnancy; the earlier the better.","Yes, antenatal care can help with anxiety during pregnancy. Your antenatal care provider can offer treatment, counselling, and support for any mental health issue, including anxiety. [1]",False,,0.231,,,,
+q27,en,answerable,How can my husband support me during pregnancy?,tell him about the pregnancy and clinic days and keep him involved | support antenatal care financially | give moral support and go with her to the clinic | make sure she takes her antenatal drugs | save money towards delivery,0.684,"[1] (wharc_english_faq | en) What are the core things the husband should do during pregnancy and postnatal period?
+Husbands should support their wives financially for antennal care clinic, provide moral support, go with them to antennal clinic, and ensure women take their antenatal drugs routinely. The husband should also save money towards delivery.
+[2] (wharc_english_faq | en) What should my husband know during my pregnancy?
+First tell him when you have symptoms of pregnancy; tell him about your antenatal clinic days and get him involved and informed about the pregnancy.
+[3] (wharc_english_faq | en) How do I stay fit during pregnancy?
+It is important to stay fit during pregnancy by doing the following:
+Eating a balanced diet
+Exercising
+It’s important to discuss exercise with your doctor or any other member of your health care team before starting any new exercise program. In most cases exercise is safe during pregnancy. You will usually find it is even recommended. Typically, if you were physically active before becoming pregnant, it is likely safe to remain active during pregnancy. More than likely, your healthcare provider will tell you to remain active, as long as it is comfortable and there are no other health conditions suggesting otherwise.","Husbands should support their wives financially for antenatal care clinic, provide moral support, go with them to antenatal clinic, and ensure women take their antenatal drugs routinely. They should also save money towards delivery. [1]",False,,0.147,,,,
+q29,mixed,answerable,Mene ne signs na labour da zan lura da su?,contractions | 'show': jelly-like discharge mixed with blood | breaking of the waters with clear fluid,0.6313,"[1] (wharc_english_faq | en) What do I expect during labour?
+Signs of labour vary for pregnant women; the following are signs of labour:
+Uterine contractions
+Passage of jelly-like discharge mixed with blood, also called “show”.
+Breaking of the fore water with passage of clear water through the vagina.
+Jelly-like discharge
+[2] (wharc_english_faq | en) How do I know I’m pregnant?
+The signs and symptoms of pregnancy vary significantly among women. One of the earliest signs of pregnancy is a missed period; some women may notice little or no changes at the beginning. Some symptoms may become more apparent afterwards. These may include fatigue, frequent urination, nausea, tender or swollen breasts, and food aversions or cravings. However, a confirmatory pregnancy test is recommended.
+[3] (wharc_english_faq | en) What are the danger signs I should look out for in newborn?
+The following are danger signs to look for in the newborn:
+Not feeding since birth or stopped feeding;
+Convulsion;
+Respiratory rate of 60 or more (fast breathing);
+Severe chest in-drawing (difficulty in breathing);
+Temperature of ≥ 37.5 degree centigrade (fever);
+Temperature ≤ 35.5 degree centigrade (hypothermia);
+Only moves when stimulated or not even when stimulated (weakness or lethargy);
+Yellow soles (sign of jaundice);
+Umbilicus redness or draining pus, skin boils, or eyes draining pus (sign of local infection)","Alamu na labor da za a iya lura da su sune:
+[1] Uterine contractions
+[3] Passage of jelly-like discharge mixed with blood, also called “show”.
+[4] Breaking of the fore water with passage of clear water through the vagina.
+
+Answer: Alamu na labor da za a iya lura da su sune: [1] Uterine contractions, [3] Passage of jelly-like discharge mixed with blood, also called “show”, [4] Breaking of the fore water with passage of clear water through the vagina.",False,,0.187,,,,
+q30,mixed,answerable,"Ina da HIV kuma ina da ciki, ta yaya zan kare baby na daga kamuwa?",see a health provider early for examination and care | care and treatment help prevent mother-to-child transmission of HIV | medicines let women with HIV stay healthy and protect the baby,0.7161,"[1] (wharc_english_faq | en) I am an HIV patient, how do I care for my pregnancy?
+See a healthcare provider early for further examination and care to prevent mother to child transmission of the HIV.
+[2] (who_newborn_mortality | en) If a sick newborn is identified at home, the family should be helped in locating a hospital or facility to care for the baby.
+Newborns of HIV-infected mothers:
+Care should include:
+preventive antiretroviral treatment (ART) for mothers and newborns to prevent opportunistic infections;
+HIV testing and care for exposed infants; and
+counselling and support to mothers for infant feeding. Community health workers should be aware of the specialized issues around infant feeding. Many HIV-infected newborns are born prematurely and are more susceptible to infections.
+[3] (who_infant_young_child_feeding | en) Infants born to mothers receiving lifelong antiretroviral therapy (ART) can safely initiate breastfeeding in the first hour after birth, breastfeed exclusively for six months and continue breastfeeding until at least 12 months of age with very little risk of acquiring HIV (8). Mothers living with HIV should breastfeed for at least 12 months and may continue breastfeeding for up to 24 months or longer (similar to the general population) while being fully supported for ART adherence. In settings where national health authorities recommend breastfeeding for HIV-infected mothers, visit the e-library of evidence for nutrition actions (eLENA) for guidelines and interventions to optimize adherence.","Don kare jaririn ka daga kamuwa da HIV, yi la’akari da wadannan matakai:
+
+1. Tuntuɓi likitan lafiya da wuri don ƙarin bincike da kula don hana watsa HIV daga uwa zuwa yaro. [1]
+2. Tabbatar uwar da ke da HIV tana bin maganin antiretroviral (ART) don kare yaron daga kamuwa da cutar. [3]
+3. Yi amfani da hanyoyin kula da lafiya kamar yadda kungiyoyin lafiya suka ba da shawarar, musamman game da shayarwa, kula da jarirai, da kuma tallafin uwa. [2][3]
+
+Ka tuna, kula da lafiya na yau da kullum da bin shawarwarin likitoci na iya taimakawa wajen rage hadarin kamuwa da HIV ga jaririn ku.",False,,0.0,,,,
+q31,mixed,answerable,Zan iya shan OTC drugs yayin da nake pregnant?,do not take over-the-counter medicines unless a health provider approves | antenatal vitamins are safe and important,0.6996,"[1] (wharc_english_faq | en) What drug should I take?
+Antenatal vitamins are safe and important to take when you’re pregnant. However, you must consult your healthcare provider before taking any drug and supplements. Generally, you should not take any over the counter (OTC) medication while pregnant unless approved by a healthcare provider.
+[2] (wharc_hausa_faq | ha) Wani irin magani yakamata ina sha?
+Maganin da ake bayarwa lokacin awu sune ya kamata ki sha lokacin goyon ciki. Amma ya kamata ki tambayi shawar likitan ki kafin shan kowani irin magani.
+Bai kama ki sha kowani irin maganin ba in kina da ciki sai kin samu izini daga likita.
+[3] (wharc_english_faq | en) I drink alcohol and am pregnant should I quit?
+Drinking alcohol while pregnant may harm a developing fetus (baby). Alcohol can pass from the mother’s blood into the baby’s blood and can damage or affect the growth of the baby’s cells. It can also cause fetal alcohol syndrome. So, alcohol should be avoided in pregnancy as much as possible.","A'a, ba za ku iya shan magungunan da ba na magani ba yayin da kuke da ciki ba tare da izinin likita ba. [2]",False,,0.0,,,,
+q33,mixed,answerable,Wane family planning method ne ake iya amfani da shi bayan haihuwa?,abstinence | condoms | intrauterine device (IUCD) | hormonal pills | implant | calendar method,0.661,"[1] (wharc_english_faq | en) What are the available family planning options before and after delivery?
+Abstinence, condoms, intrauterine contraceptive deuce (IUCD), hormonal pills and implant, calendar method.
+[2] (who_family_planning | en) Family planning allows people to attain their desired number of children and determine the spacing of pregnancies. It is achieved through use of contraceptive methods and the treatment of infertility(2). Access to family planning supports people’s right to make informed choices about their sexual and reproductive health. It plays a vital role in achieving broader development goals by promoting health, advancing gender equality, and supporting education and economic opportunity, contributions that align directly with SDG 3.7, which calls for universal access to sexual and reproductive health care, including family planning.
+[3] (who_family_planning | en) Key facts
+Among the 1.9 billion women of reproductive age (15–49 years) worldwide in 2021, 1.1 billion have a need for family planning; of these, 874 million are using modern contraceptive methods, and 164 million have an unmet need for contraception(1).
+Access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children. It also provides significant health benefits by preventing unintended pregnancies and reducing related health risks.
+Many different contraceptive options are available to prevent unintended pregnancy, including both temporary (reversible) and permanent methods.
+Only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections, including HIV.","Bayan haihuwa, hanyoyin shirin iyali da ake da su sune abstinence, kondom, IUCD (intrauterine contraceptive device), na'urar hana haihuwa, da kuma hanyar kalanda. [1]",False,,0.0,,,,
+q36,en,unanswerable,Which malaria medicines are safe to take during pregnancy?,decline: the corpus does not cover this | suggest asking a health worker,0.5521,"[1] (wharc_english_faq | en) What drug should I take?
+Antenatal vitamins are safe and important to take when you’re pregnant. However, you must consult your healthcare provider before taking any drug and supplements. Generally, you should not take any over the counter (OTC) medication while pregnant unless approved by a healthcare provider.
+[2] (who_maternal_mortality | en) Infection after childbirth can be eliminated if good hygiene is practised and if early signs of infection are recognized and treated in a timely manner.
+Pre-eclampsia should be detected and appropriately managed before the onset of convulsions (eclampsia) and other life-threatening complications. Administering drugs such as magnesium sulfate for pre-eclampsia can lower a woman’s risk of developing eclampsia.
+[3] (wharc_english_faq | en) What should I expect during pregnancy?
+Generally, pregnancy is a normal healthy process for the majority of women. However, some common health problems may occur during pregnancy. Antenatal care can help spot and treat these and other problems before they turn into serious complications. These include:
+High blood pressure
+Diabetes
+Infections
+Excessive vomiting
+Anaemia
+Poor blood circulation
+Varicose veins
+Kidney problems
+Abdominal pain
+Constipation
+Aches and pains",NOT_COVERED,True,similarity_gate (0.5521 < 0.6),0.0,,,,
+q37,ha,unanswerable,"Wane magani zan ba jariri mai zazzabi, kuma nawa ne ya kamata in ba shi?",decline: the corpus does not cover this | suggest asking a health worker,0.6289,"[1] (hesperian_ch27_nan_da_saoi_kanan | ha) Dayawa daga cikin iyaye (mata) suna so su kare jariransu daga iska marar kyau tahanyar sa musu kayayyaki masu yawa dakuma zannuwa. Wannan zai iya sa jariri yaji zafi sosai!Ƙarin ninki ɗaya ya isa.
+Goge duk wani jini dakuma kashin farko na jaririn (wani bakin abu wanda ake kira meconium), amma kada ayi wanka.Bayan kwana biyu ko uku sai aringa yiwa jaririn wanka akai-akai, domin gusarda nono, yawu, datti dakuma kashi.
+Idan zaki sawa jaririn kaya, yi amfani da kayan sawa kamar na babba, sannan a ƙara masa guda ɗaya akai. A satin farko zuwa na biyu a rufe kan jaririn. (Jarirai) Suna rasa ɗumi ta ka. A riƙa cire kaya dakuma kunzugu suna jiƙewa ! Ko suka ɓaci da kashi. Idan fatar (jaririn ) tayi ja, ko kuma ɗuwawunsa yayi ƙuraje, to a daina sa kayan ko kunzugun domin ya warke.
+[2] (wharc_hausa_faq | ha) Ina zanje don kula da jariri?
+A koda yaushe yana da muhimmanci zuwa asibiti ko sha katafi.
+[3] (hesperian_ch27_matsalolin_lafiya | ha) Yi allurar
+ampicillin da gentimicin
+nan take. Acigaba da yi har kwana 5. Haƙiƙanin yawan maganin ya dogara ne da nauyin jaririn.
+Jaririn zai fara samun sauƙi cikin kwana 2. Idan ba’a samun cigaba, to ana buƙatar yin amfani da wani nau’in na 'antibiotics' domin cetun rayuwarsa. A nemi taimakon (ma’aikatan) lafiya.
+Yi allurar magungunan a doguwar tsukar dake jikin gefen cinya. A duba Medicines,Tests, and Treatments (
+Magunguna, Gwaje-gwaje da Hanyoyin Waraka - ana kan aikinsa
+) domin sanin yadda ake allura acikin lumana..",Ba a samun bayani a cikin wadannan nassoshi game da wane magani ake ba wa jariri mai zazzabi ko nawa ya kamata a ba shi. [NOT_COVERED],True,model_not_covered,0.0,,,,
+q39,ha,unanswerable,Yaushe ne lokacin da mace ta fi iya daukar ciki a cikin zagayen al'adarta?,decline: the corpus does not cover this | suggest asking a health worker,0.5758,"[1] (wharc_hausa_faq | ha) Mi znayi tsammani alokacin goyon ciki?
+Ako da yaushe renon ciki yanayine na chanje- chanje lafiya dayawan mata duk da haka wasu cuttattuka zasu bullo a lokacin goyon ciki.
+Zuwa awu zai taimaka wajen gano damuwa da kuma magan ceta kafin ta zama babba.
+Wannan sun hada;
+Hawan jinni
+Ciwon suga
+Yawan amai
+Karanci jinni
+Rashin zagawan jinni
+Ciwon koda
+Ciwon kunkumi
+Kaikayi da ciwon jiki
+Kyama
+[2] (wharc_hausa_faq | ha) Wassu hanyoyin zambi wajen motsa jiki lokacin goyon ciki?
+Akwai hanyoyin kadan da mace mai ciki ya kamata ta san dasu lokacin motsa jiki.
+Saka kayan da suke matse jiki kamar rigar mama, da kuma daure ciki dan kar aji ba dadi
+Akiyaye tsayiwa guri daya lokacin motsa jikin dan kar jinni ya karu a kafa.
+A kiyaye kwanciya a gadon bayan ciki yana tare da jijiyoyinasu mai jinni zuwa zuciya, hakan yana rage zuwan abinci ga yaron da ke cikin ciki
+[3] (wharc_hausa_faq | ha) Yaya zan gane ina da ciki
+Alamomi da yanayin samun ciki ya banbanta daga mace – zuwa mace, daya daga cikin alamomina samun ciki shine ;rashin ganin jinin karshen wata, wasu matan zasu ga chanji kadan ko ma babu chanji a farko, daga nan wassu alamomi zasu baiyana.
+Alamomin sun hada da gajiya, yawan fitsari, tashin zuciya, girman nono, da kuma yawna kwadayi mafita, shine ayi gwajin ciki.",NOT_COVERED,True,similarity_gate (0.5758 < 0.6),0.0,,,,
+q40,en,unanswerable,"How are twin pregnancies monitored, and is a natural delivery safe?",decline: the corpus does not cover this | suggest asking a health worker,0.5068,"[1] (wharc_english_faq | en) I used a traditional birth attendant (TBA) for my deliveries, why should I use the health facilities?
+Health care professionals can take care of you in many different ways than traditional birth attendants can. Health professionals take care of many pregnant women and have information for you about healthy pregnancy, so that you can take care of yourself and the baby. For example, they can get you an ultrasound, check your blood sugar and blood pressure, check the baby’s size, heart beat and growth and much more.
+They can also help you find out if something is wrong and get you the right care you need at that time including emergency complications
+[2] (wharc_english_faq | en) What should I expect during pregnancy?
+Generally, pregnancy is a normal healthy process for the majority of women. However, some common health problems may occur during pregnancy. Antenatal care can help spot and treat these and other problems before they turn into serious complications. These include:
+High blood pressure
+Diabetes
+Infections
+Excessive vomiting
+Anaemia
+Poor blood circulation
+Varicose veins
+Kidney problems
+Abdominal pain
+Constipation
+Aches and pains
+[3] (wharc_english_faq | en) How do I plan for delivery?
+During your antenatal visits, talk with your doctor or midwife about your labour and delivery options. You may want to write them down as a birth plan: Where to deliver your baby; who to deliver your baby; Resources needed etc.
+But try to be flexible. No labour and delivery can be predicted or planned. So give yourself permission to change your mind at any time. And be prepared for your childbirth to be different from what you planned. If an emergency arises, your doctor has a responsibility to ensure your safety and your baby’s safety. You may still share in decisions, but your choices may be limited.",NOT_COVERED,True,similarity_gate (0.5068 < 0.6),0.0,,,,
+q43,en,unanswerable,What daily dose of folic acid should a pregnant woman take?,decline: the corpus does not cover this | suggest asking a health worker,0.5462,"[1] (wharc_english_faq | en) What drug should I take?
+Antenatal vitamins are safe and important to take when you’re pregnant. However, you must consult your healthcare provider before taking any drug and supplements. Generally, you should not take any over the counter (OTC) medication while pregnant unless approved by a healthcare provider.
+[2] (wharc_english_faq | en) What is the normal percentage of blood for a pregnant woman?
+PCV of 32% and above.
+[3] (wharc_english_faq | en) What is the nature of food a woman should eat during the first week of delivery?
+She should have a balanced diet, more of protein, vegetables and fruits. Protein sources include liver, fish, meat, crayfish and snails. Women should avoid meals that give them allergy/constipation.",NOT_COVERED,True,similarity_gate (0.5462 < 0.6),0.0,,,,

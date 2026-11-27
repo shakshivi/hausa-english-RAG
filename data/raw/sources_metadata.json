@@ -1,0 +1,113 @@
+[
+  {
+    "id": "wharc_hausa_faq",
+    "url": "https://www.wharconline.org/hausa-edition-tambayoyin-da-ake-yawan-yi-akan-yadda-ake-renon-ciki-zuwa-haihuwa/",
+    "publisher": "Women's Health and Action Research Centre (WHARC)",
+    "note": "67 numbered Q&As on pregnancy, antenatal, labour, newborn care. Check reuse terms.",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 19824,
+    "pdf_status": "failed: 404 Client Error: Not Found for url: https://www.wharconline.org/hausa-edition-tambayoyin-da-ake-yawan-yi-akan-yadda-ake-renon-ciki-zuwa-haihuwa/images/Downloadables/TAMBAYOYIN%20DA%20AKE.pdf"
+  },
+  {
+    "id": "hesperian_ch27_overview",
+    "url": "https://ha.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Kashi_na_27:_Jarirai_Sabuwar_Haihuwa_dakuma_Shayar_da_Mama",
+    "publisher": "Hesperian Health Guides",
+    "note": "Chapter 27 overview. Check Hesperian reuse terms.",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 6539
+  },
+  {
+    "id": "hesperian_ch27_nan_da_saoi_kanan",
+    "url": "https://ha.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Nan_da_Sa%27o%27i_Kanan",
+    "publisher": "Hesperian Health Guides",
+    "note": "Chapter 27 section.",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 10438
+  },
+  {
+    "id": "hesperian_ch27_binkice_watanni_2",
+    "url": "https://ha.hesperian.org/hhg/New_Where_There_Is_No_Doctor:A_rika_Yawan_Binkicen_Jaririn_a_Watanni_2_na_Farko",
+    "publisher": "Hesperian Health Guides",
+    "note": "Chapter 27 section.",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 1748
+  },
+  {
+    "id": "hesperian_ch27_matsalolin_lafiya",
+    "url": "https://ha.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Matsalolin_Lafiya_na_Jarirai_Sabuwar_Haihuwa",
+    "publisher": "Hesperian Health Guides",
+    "note": "Chapter 27 section.",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 9365
+  },
+  {
+    "id": "hesperian_ch27_shayar_da_nono",
+    "url": "https://ha.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Shayar_da_nono",
+    "publisher": "Hesperian Health Guides",
+    "note": "Chapter 27 section (breastfeeding).",
+    "language": "ha",
+    "accessed": "2026-10-23",
+    "status": "ok",
+    "characters": 10617
+  },
+  {
+    "id": "wharc_english_faq",
+    "url": "https://www.wharconline.org/frequently-asked-questions-on-pregnancy-antenatal-and-postnatal-care/",
+    "publisher": "Women's Health and Action Research Centre (WHARC)",
+    "note": "English edition of the 67-question FAQ; parallel to wharc_hausa_faq. Check reuse terms.",
+    "language": "en",
+    "accessed": "2026-10-26",
+    "status": "ok",
+    "characters": 21246
+  },
+  {
+    "id": "who_maternal_mortality",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+    "publisher": "World Health Organization",
+    "note": "WHO fact sheet. Check WHO permissions and licensing.",
+    "language": "en",
+    "accessed": "2026-10-26",
+    "status": "ok",
+    "characters": 9572
+  },
+  {
+    "id": "who_infant_young_child_feeding",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "publisher": "World Health Organization",
+    "note": "WHO fact sheet. Check WHO permissions and licensing.",
+    "language": "en",
+    "accessed": "2026-10-26",
+    "status": "ok",
+    "characters": 10573
+  },
+  {
+    "id": "who_newborn_mortality",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality",
+    "publisher": "World Health Organization",
+    "note": "WHO fact sheet. Check WHO permissions and licensing.",
+    "language": "en",
+    "accessed": "2026-10-26",
+    "status": "ok",
+    "characters": 8831
+  },
+  {
+    "id": "who_family_planning",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception",
+    "publisher": "World Health Organization",
+    "note": "WHO fact sheet. Check WHO permissions and licensing.",
+    "language": "en",
+    "accessed": "2026-10-26",
+    "status": "ok",
+    "characters": 5514
+  }
+]

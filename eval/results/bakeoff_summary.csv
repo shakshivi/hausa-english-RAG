@@ -1,0 +1,4 @@
+﻿model,answers scored,mean faithfulness,mean Hausa quality,key facts covered,critical errors,abstains correctly (unanswerable),false refusals (answerable),English leakage in Hausa answers
+gemma4-12b,0,,,-,0,3/4,0/14,
+gemma4-e4b,0,,,-,0,3/4,1/14,
+natlas-8b,0,,,-,0,3/4,0/14,

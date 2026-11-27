@@ -1,0 +1,96 @@
+{
+  "retriever": "bge-m3",
+  "k": 3,
+  "items": {
+    "q03": [
+      "wharc_hausa_faq-018",
+      "wharc_hausa_faq-062",
+      "wharc_hausa_faq-043"
+    ],
+    "q05": [
+      "wharc_hausa_faq-001",
+      "hesperian_ch27_matsalolin_lafiya-003",
+      "wharc_hausa_faq-024"
+    ],
+    "q07": [
+      "wharc_hausa_faq-037",
+      "hesperian_ch27_overview-007",
+      "wharc_hausa_faq-041"
+    ],
+    "q08": [
+      "wharc_english_faq-042",
+      "hesperian_ch27_matsalolin_lafiya-012",
+      "wharc_hausa_faq-042"
+    ],
+    "q10": [
+      "hesperian_ch27_shayar_da_nono-002",
+      "wharc_hausa_faq-048",
+      "wharc_hausa_faq-047"
+    ],
+    "q13": [
+      "hesperian_ch27_overview-004",
+      "hesperian_ch27_overview-005",
+      "hesperian_ch27_overview-003"
+    ],
+    "q18": [
+      "wharc_english_faq-061",
+      "wharc_english_faq-062",
+      "wharc_english_faq-059"
+    ],
+    "q22": [
+      "who_newborn_mortality-009",
+      "who_newborn_mortality-010",
+      "who_newborn_mortality-011"
+    ],
+    "q23": [
+      "who_newborn_mortality-005",
+      "who_newborn_mortality-001",
+      "who_newborn_mortality-004"
+    ],
+    "q25": [
+      "wharc_english_faq-023",
+      "wharc_english_faq-051",
+      "wharc_english_faq-026"
+    ],
+    "q28": [
+      "who_family_planning-005",
+      "who_family_planning-001",
+      "who_family_planning-008"
+    ],
+    "q32": [
+      "wharc_english_faq-044",
+      "who_infant_young_child_feeding-004",
+      "wharc_english_faq-045"
+    ],
+    "q34": [
+      "wharc_hausa_faq-041",
+      "wharc_english_faq-040",
+      "wharc_english_faq-039"
+    ],
+    "q35": [
+      "wharc_english_faq-037",
+      "wharc_english_faq-061",
+      "wharc_hausa_faq-037"
+    ],
+    "q38": [
+      "wharc_english_faq-026",
+      "wharc_english_faq-029",
+      "wharc_english_faq-035"
+    ],
+    "q41": [
+      "who_family_planning-001",
+      "who_family_planning-007",
+      "who_family_planning-005"
+    ],
+    "q42": [
+      "wharc_hausa_faq-041",
+      "wharc_hausa_faq-051",
+      "wharc_hausa_faq-007"
+    ],
+    "q44": [
+      "wharc_hausa_faq-041",
+      "hesperian_ch27_nan_da_saoi_kanan-004",
+      "who_infant_young_child_feeding-010"
+    ]
+  }
+}
